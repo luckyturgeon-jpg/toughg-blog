@@ -83,6 +83,7 @@ def page(title,desc,path,body,ld=None,img=None):
     return f"""<!DOCTYPE html><html lang="en"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="fo-verify" content="66f71c41-a164-4c96-9b77-7649def0cfda" />
+<meta name="google-site-verification" content="ylfyDuX6N-ohAJEnymM8dLZoS5WINHKMr_pC3KlQ9CU" />
 <title>{esc(title)} | TOUGH G Motivation</title><meta name="description" content="{esc(desc)}">
 <link rel="canonical" href="{canon}"><meta property="og:title" content="{esc(title)}">
 <meta property="og:description" content="{esc(desc)}"><meta property="og:type" content="website">
