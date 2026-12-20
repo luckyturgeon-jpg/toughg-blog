@@ -14,7 +14,7 @@ Base: https://toughg.com (temporary github.io until toughg.com bought; then rebu
 - 09-hard-thing-first.png -> https://toughg.com/posts/30-day-discipline-challenge/
 - 10-fragrance-mistakes.png -> https://toughg.com/posts/cologne-mistakes-that-make-you-smell-cheap/
 
-## 31 post pins (titles to publish)
+## 34 post pins (titles to publish)
 - Men's Fragrance Guide | 7 Families, When to Wear Each -> https://toughg.com/posts/fragrance-families-every-man-should-know/ (board: Fragrance)
 - 5 Cologne Mistakes | Smell Expensive Instead -> https://toughg.com/posts/cologne-mistakes-that-make-you-smell-cheap/ (board: Fragrance)
 - Make Cologne Last All Day | 6 Simple Rules -> https://toughg.com/posts/make-cologne-last-all-day/ (board: Fragrance)
@@ -46,6 +46,9 @@ Base: https://toughg.com (temporary github.io until toughg.com bought; then rebu
 - 7 Thinking Traps | Psychology for Men -> https://toughg.com/posts/cognitive-distortions-men-over-23/ (board: Habits & Mindset)
 - Strength + Recovery | 7 Rules for Men -> https://toughg.com/posts/strength-recovery-men-over-23/ (board: Fitness & Discipline)
 - Communicate Like a Professional | 7 Rules -> https://toughg.com/posts/professional-communication-negotiation-men/ (board: Professional)
+- Discipline When Motivation Dies | 7 Rules -> https://toughg.com/posts/discipline-when-motivation-dies-men-over-23/ (board: Habits & Mindset)
+- Summer Fragrance in Heat | 7 Rules for Men -> https://toughg.com/posts/summer-fragrance-heat-guide-men-over-23/ (board: Fragrance)
+- Body Grooming Guide | 7 Manscaping Rules -> https://toughg.com/posts/body-grooming-manscaping-guide-men-over-23/ (board: Grooming)
 
 ## 10 new pins: fragrance + grooming appliances for men over 23 (titles + descriptions)
 - 3-Fragrance Rotation After 23 | Fresh, Evening, Formal -> https://toughg.com/posts/build-3-fragrance-rotation-after-23/ (board: Fragrance)
@@ -80,3 +83,9 @@ Base: https://toughg.com (temporary github.io until toughg.com bought; then rebu
   Description: Strength and recovery for men over 23: progressive overload, training frequency, protein, sleep, daily walking, mobility and planned easier weeks. Sustainable physical performance without extreme routines or medical claims.
 - Communicate Like a Professional | 7 Rules -> https://toughg.com/posts/professional-communication-negotiation-men/ (board: Professional)
   Description: Professional communication for men over 23: clear writing, active listening, meeting discipline, boundaries, feedback and calm negotiation basics — skills that raise your value at work and in business.
+- Discipline When Motivation Dies | 7 Rules -> https://toughg.com/posts/discipline-when-motivation-dies-men-over-23/ (board: Habits & Mindset)
+  Description: Discipline when motivation dies: seven rules for men over 23 — shrink the task, use fixed cues, design your environment, track evidence and restart calmly after bad days. Original TOUGH G guide, save for hard mornings.
+- Summer Fragrance in Heat | 7 Rules for Men -> https://toughg.com/posts/summer-fragrance-heat-guide-men-over-23/ (board: Fragrance)
+  Description: Summer fragrance guide for men over 23: citrus, green and aquatic families, spray counts for heat, pulse-point placement, storage away from sun and smart reapplication. Save before your next warm-weather purchase.
+- Body Grooming Guide | 7 Manscaping Rules -> https://toughg.com/posts/body-grooming-manscaping-guide-men-over-23/ (board: Grooming)
+  Description: Body grooming and manscaping guide for men over 23: guard lengths, a sensible zone-by-zone routine, tool cleaning, skin comfort basics and maintenance. Practical, no extremes — save for your next grooming session.
