@@ -14,7 +14,7 @@ Base: https://luckyturgeon-jpg.github.io/toughg-blog (temporary github.io until 
 - 09-hard-thing-first.png -> https://luckyturgeon-jpg.github.io/toughg-blog/posts/30-day-discipline-challenge/
 - 10-fragrance-mistakes.png -> https://luckyturgeon-jpg.github.io/toughg-blog/posts/cologne-mistakes-that-make-you-smell-cheap/
 
-## 25 post pins (titles to publish)
+## 26 post pins (titles to publish)
 - Men's Fragrance Guide | 7 Families, When to Wear Each -> https://luckyturgeon-jpg.github.io/toughg-blog/posts/fragrance-families-every-man-should-know/ (board: Fragrance)
 - 5 Cologne Mistakes | Smell Expensive Instead -> https://luckyturgeon-jpg.github.io/toughg-blog/posts/cologne-mistakes-that-make-you-smell-cheap/ (board: Fragrance)
 - Make Cologne Last All Day | 6 Simple Rules -> https://luckyturgeon-jpg.github.io/toughg-blog/posts/make-cologne-last-all-day/ (board: Fragrance)
@@ -40,6 +40,7 @@ Base: https://luckyturgeon-jpg.github.io/toughg-blog (temporary github.io until 
 - Choose a Beard Trimmer | Guards, Battery, Waterproof -> https://luckyturgeon-jpg.github.io/toughg-blog/posts/how-to-choose-beard-trimmer/ (board: Grooming)
 - Hair Clipper Basics | Home Cuts Without Regret -> https://luckyturgeon-jpg.github.io/toughg-blog/posts/hair-clipper-basics-home-cuts/ (board: Grooming)
 - Make Grooming Tools Last | 7 Maintenance Habits -> https://luckyturgeon-jpg.github.io/toughg-blog/posts/grooming-appliance-maintenance-that-lasts/ (board: Grooming)
+- 5 Anime Heroes | 5 Discipline Lessons for Men -> https://luckyturgeon-jpg.github.io/toughg-blog/posts/anime-heroes-discipline-lessons-for-men/ (board: Habits & Mindset)
 
 ## 10 new pins: fragrance + grooming appliances for men over 23 (titles + descriptions)
 - 3-Fragrance Rotation After 23 | Fresh, Evening, Formal -> https://luckyturgeon-jpg.github.io/toughg-blog/posts/build-3-fragrance-rotation-after-23/ (board: Fragrance)
@@ -62,3 +63,5 @@ Base: https://luckyturgeon-jpg.github.io/toughg-blog (temporary github.io until 
   Description: Hair clipper basics for men over 23: guard numbers explained, blending, neckline cleanup and the mistakes that ruin home haircuts, plus when to see a barber.
 - Make Grooming Tools Last | 7 Maintenance Habits -> https://luckyturgeon-jpg.github.io/toughg-blog/posts/grooming-appliance-maintenance-that-lasts/ (board: Grooming)
   Description: Grooming appliance maintenance for men over 23: cleaning, oiling, charging and storage habits that make trimmers, shavers and clippers last for years.
+- 5 Anime Heroes | 5 Discipline Lessons for Men -> https://luckyturgeon-jpg.github.io/toughg-blog/posts/anime-heroes-discipline-lessons-for-men/ (board: Habits & Mindset)
+  Description: Anime motivation for men: pride, limit-breaking, boredom discipline, leveling from weakest and underdog training — five discipline lessons from beloved anime heroes, applied to real life after 23.
