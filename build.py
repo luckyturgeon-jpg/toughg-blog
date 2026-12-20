@@ -74,6 +74,7 @@ def page(title,desc,path,body,ld=None):
     nav="".join(f'<a href="{PREFIX}/categories/{k}/">{v[0]}</a>' for k,v in CATS.items())
     return f"""<!DOCTYPE html><html lang="en"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="fo-verify" content="66f71c41-a164-4c96-9b77-7649def0cfda" />
 <title>{esc(title)} | TOUGH G Motivation</title><meta name="description" content="{esc(desc)}">
 <link rel="canonical" href="{canon}"><meta property="og:title" content="{esc(title)}">
 <meta property="og:description" content="{esc(desc)}"><meta property="og:type" content="website">
