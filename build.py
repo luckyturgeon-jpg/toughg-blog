@@ -59,6 +59,11 @@ h2{font-family:Arial,sans-serif;font-weight:900;text-transform:uppercase;letter-
 .card h3 a{color:#fff}.card h3 a:hover{color:var(--amber);text-decoration:none}
 .cat{display:inline-block;font-family:Arial,sans-serif;font-size:.72rem;font-weight:900;text-transform:uppercase;letter-spacing:.2em;color:#000;background:var(--gold);padding:4px 9px}
 .card p,.muted{color:var(--muted)}
+.card{padding:0;overflow:hidden}.card .card-body{padding:20px 22px 22px}
+.card img.cover{width:100%;aspect-ratio:1200/630;object-fit:cover;display:block;border-bottom:3px solid var(--gold)}
+figure.post-img{margin:28px 0}figure.post-img img{width:100%;height:auto;display:block;border:1px solid var(--line);border-bottom:4px solid var(--gold)}
+figure.post-img figcaption{color:var(--muted);font-family:Arial,sans-serif;font-size:.85rem;padding:10px 4px 0}
+.segment img{width:100%;aspect-ratio:1200/630;object-fit:cover;display:block;margin:-26px -22px 16px;width:calc(100% + 44px);max-width:none}
 .read{font-family:Arial,sans-serif;font-weight:900;font-size:.8rem;letter-spacing:.2em;text-transform:uppercase;color:var(--amber)}
 .cta{border:2px solid var(--gold);border-left:8px solid var(--red);padding:30px;text-align:center;margin:40px 0;background:linear-gradient(135deg,#000,#1a1408)}
 .cta h2{border:0;padding:0;margin-top:0}
@@ -71,7 +76,7 @@ footer nav a{border:0;background:transparent;padding:4px 8px;font-size:.8rem}
 .btn{display:block;text-align:center}.btn.alt{margin-left:0}.grid,.segments{grid-template-columns:1fr}nav a{padding:8px 10px;font-size:.78rem}}
 """
 def esc(s): return html.escape(s,quote=True)
-def page(title,desc,path,body,ld=None):
+def page(title,desc,path,body,ld=None,img=None):
     canon=BASE+path
     lds=f'<script type="application/ld+json">{json.dumps(ld)}</script>' if ld else ""
     nav="".join(f'<a href="{PREFIX}/categories/{k}/">{v[0]}</a>' for k,v in CATS.items())
@@ -81,7 +86,7 @@ def page(title,desc,path,body,ld=None):
 <title>{esc(title)} | TOUGH G Motivation</title><meta name="description" content="{esc(desc)}">
 <link rel="canonical" href="{canon}"><meta property="og:title" content="{esc(title)}">
 <meta property="og:description" content="{esc(desc)}"><meta property="og:type" content="website">
-<meta property="og:url" content="{canon}"><meta name="twitter:card" content="summary">
+<meta property="og:url" content="{canon}">{f'<meta property="og:image" content="{img}"><meta name="twitter:image" content="{img}">' if img else ""}<meta name="twitter:card" content="summary_large_image">
 <link rel="stylesheet" href="{PREFIX}/style.css">{lds}</head><body>
 <header><div class="logo">TOUGH <b>G</b></div><p class="tag">Image &bull; Money &bull; Mindset &bull; Fitness &bull; Professional</p>
 <nav><a href="{PREFIX}/">Home</a>{nav}<a href="{PREFIX}/shop/">Shop</a><a href="{PREFIX}/about/">About</a></nav></header>
@@ -92,8 +97,35 @@ def write(path,content):
     full=os.path.join(ROOT,path.lstrip("/"))
     os.makedirs(os.path.dirname(full),exist_ok=True)
     open(full,"w",encoding="utf-8").write(content)
+
+import hashlib, textwrap
+ICONS={
+"fragrance":'<rect x="880" y="300" width="150" height="220" rx="18" fill="none" stroke="#f0b429" stroke-width="14"/><rect x="925" y="235" width="60" height="65" fill="#d4a017"/><rect x="905" y="200" width="100" height="38" fill="#b91c1c"/><circle cx="955" cy="405" r="42" fill="#d4a017"/>',
+"grooming":'<circle cx="900" cy="470" r="58" fill="none" stroke="#f0b429" stroke-width="16"/><circle cx="1010" cy="470" r="58" fill="none" stroke="#f0b429" stroke-width="16"/><path d="M925 425 L1040 215 M985 425 L870 215" stroke="#f5f0e6" stroke-width="16" stroke-linecap="round"/>',
+"style":'<path d="M955 190 L1060 260 L1015 530 L895 530 L850 260 Z" fill="none" stroke="#f0b429" stroke-width="14"/><path d="M955 190 L920 330 L955 430 L990 330 Z" fill="#b91c1c"/>',
+"money":'<circle cx="900" cy="420" r="95" fill="none" stroke="#f0b429" stroke-width="16"/><circle cx="1015" cy="320" r="70" fill="none" stroke="#b91c1c" stroke-width="14"/><text x="900" y="455" font-family="Arial Black,Arial" font-size="92" fill="#f0b429" text-anchor="middle">$</text>',
+"habits":'<path d="M955 180 C1030 280 1075 340 1075 430 a120 120 0 1 1 -240 0 C835 340 885 280 955 180Z" fill="none" stroke="#f0b429" stroke-width="14"/><path d="M955 330 C995 390 1010 420 1010 465 a55 55 0 1 1 -110 0 C900 420 920 385 955 330Z" fill="#b91c1c"/>',
+"fitness":'<rect x="830" y="350" width="250" height="34" fill="#f5f0e6"/><rect x="855" y="270" width="42" height="195" fill="#d4a017"/><rect x="1013" y="270" width="42" height="195" fill="#d4a017"/><rect x="805" y="305" width="36" height="125" fill="#b91c1c"/><rect x="1069" y="305" width="36" height="125" fill="#b91c1c"/>',
+"professional":'<rect x="815" y="300" width="285" height="205" rx="14" fill="none" stroke="#f0b429" stroke-width="14"/><path d="M900 300 v-55 a55 40 0 0 1 115 0 v55" fill="none" stroke="#f5f0e6" stroke-width="14"/><rect x="815" y="385" width="285" height="18" fill="#b91c1c"/><rect x="925" y="372" width="65" height="44" fill="#d4a017"/>'}
+def _wrap(t,n=24):
+    return textwrap.wrap(t,width=n)[:4]
+def svg_cover(p,mid=False):
+    h=int(hashlib.md5(p["slug"].encode()).hexdigest()[:6],16)
+    accent=["#d4a017","#b91c1c","#f0b429"][h%3]
+    cat=esc(CATS[p["cat"]][0].upper())
+    if mid:
+        rows="".join(f'<circle cx="110" cy="{300+i*105}" r="26" fill="{accent}"/><text x="110" y="{312+i*105}" font-family="Arial Black,Arial" font-size="30" fill="#000" text-anchor="middle">{i+1}</text><text x="165" y="{312+i*105}" font-family="Arial" font-weight="bold" font-size="34" fill="#f5f0e6">{esc(t[:42])}</text>' for i,(t,_) in enumerate(p["items"][:3]))
+        title="THE SYSTEM"
+        body=f'<text x="70" y="150" font-family="Arial Black,Arial" font-size="64" fill="#ffffff">{title}</text><text x="72" y="205" font-family="Arial" font-weight="bold" letter-spacing="6" font-size="26" fill="#f0b429">{cat} \u2022 TOUGH G</text>{rows}'
+    else:
+        lines=_wrap(p["title"].upper(),20)
+        tsp="".join(f'<tspan x="70" dy="{0 if i==0 else 68}">{esc(l)}</tspan>' for i,l in enumerate(lines))
+        body=f'<text x="72" y="120" font-family="Arial" font-weight="bold" letter-spacing="7" font-size="27" fill="#f0b429">{cat}</text><text y="225" font-family="Arial Black,Arial" font-size="52" fill="#ffffff">{tsp}</text><rect x="70" y="520" width="180" height="10" fill="{accent}"/><text x="70" y="575" font-family="Arial" font-weight="bold" letter-spacing="5" font-size="25" fill="#a8a29e">TOUGH G \u2022 GENTLEMAN DISCIPLINE</text>'
+    icon=ICONS.get(p["cat"],ICONS["habits"])
+    return f'<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630"><defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#050505"/><stop offset=".6" stop-color="#17171a"/><stop offset="1" stop-color="#2a0d0d"/></linearGradient></defs><rect width="1200" height="630" fill="url(#g)"/><path d="M760 630 L1200 120 L1200 630 Z" fill="#b91c1c" opacity=".22"/><circle cx="955" cy="365" r="215" fill="none" stroke="{accent}" stroke-width="3" opacity=".55"/><circle cx="955" cy="365" r="175" fill="#000" opacity=".35"/>{icon}{body}</svg>'
+def cover_url(p): return f"{PREFIX}/images/{p['slug']}.svg"
 def card(p):
-    return f'<article class="card"><span class="cat">{CATS[p["cat"]][0]}</span><h3><a href="{PREFIX}/posts/{p["slug"]}/">{esc(p["title"])}</a></h3><p>{esc(p["desc"])}</p><span class="read">Read the guide &rarr;</span></article>'
+    return f'<article class="card"><a href="{PREFIX}/posts/{p["slug"]}/"><img class="cover" src="{cover_url(p)}" alt="{esc(p["title"])} cover illustration" loading="lazy" width="1200" height="630"></a><div class="card-body"><span class="cat">{CATS[p["cat"]][0]}</span><h3><a href="{PREFIX}/posts/{p["slug"]}/">{esc(p["title"])}</a></h3><p>{esc(p["desc"])}</p><span class="read">Read the guide &rarr;</span></div></article>'
 urls=[]
 # home
 SEG=[("fragrance","01","Fragrance","IMAGE — Smell like a man with standards. Families, notes, occasions, longevity."),
@@ -103,7 +135,7 @@ SEG=[("fragrance","01","Fragrance","IMAGE — Smell like a man with standards. F
 ("habits","05","Habits & Mindset","PSYCHOLOGY — Behaviour, thinking traps, gentleman habits, daily reps."),
 ("fitness","06","Fitness","PHYSICAL — Strength, recovery, conditioning. Systems that survive real life."),
 ("professional","07","Professional","INTELLECTUAL — Communication, negotiation, skills and career value.")]
-segs="".join(f'<a class="segment" href="{PREFIX}/categories/{k}/"><span class="num">{n} /</span><h3>{t}</h3><p>{d}</p><span class="count">{sum(1 for p in POSTS if p["cat"]==k)} guides &rarr;</span></a>' for k,n,t,d in SEG)
+segs="".join(f'<a class="segment" href="{PREFIX}/categories/{k}/"><img src="{cover_url(next(p for p in POSTS if p["cat"]==k))}" alt="{t} cover illustration" loading="lazy" width="1200" height="630"><span class="num">{n} /</span><h3>{t}</h3><p>{d}</p><span class="count">{sum(1 for p in POSTS if p["cat"]==k)} guides &rarr;</span></a>' for k,n,t,d in SEG)
 body=f"""<section class="hero"><p class="kicker">TOUGH G &mdash; Gentleman Discipline</p><h1>Become the man<br>you <span>respect.</span></h1><p>Image, money, mindset, fitness and professional value &mdash; five departments, practical rules for men who train, work and build. No hype. No fake reviews. Just standards you can use today.</p><div class="rules"><span>Look sharp</span><span>Build money</span><span>Think clear</span><span>Train strong</span><span>Work valuable</span></div><a class="btn" href="{PREFIX}/categories/fragrance/">Start: Fragrance</a><a class="btn alt" href="{PREFIX}/shop/">Starter Kit</a></section>
 <h2 class="section-head">Choose your arena</h2><div class="segments">{segs}</div>
 <h2 class="section-head">Start here</h2><div class="grid">{''.join(card(p) for p in POSTS[:6])}</div>
@@ -117,11 +149,14 @@ for k,(name,desc) in CATS.items():
     write(f"categories/{k}/index.html",page(name,desc,f"/categories/{k}/",b));urls.append(f"/categories/{k}/")
 # posts
 for i,p in enumerate(POSTS):
-    items="".join(f"<h2>{n}. {esc(t)}</h2><p>{esc(x)}</p>" for n,(t,x) in enumerate(p["items"],1))
+    half=max(1,len(p["items"])//2)
+    midfig=f'<figure class="post-img"><img src="{PREFIX}/images/{p["slug"]}-mid.svg" alt="{esc(p["title"])} system illustration" loading="lazy" width="1200" height="630"><figcaption>The system at a glance \u2014 original TOUGH G illustration.</figcaption></figure>'
+    items="".join((midfig if n==half+1 else "")+f"<h2>{n}. {esc(t)}</h2><p>{esc(x)}</p>" for n,(t,x) in enumerate(p["items"],1))
     rel=[q for q in POSTS if q["cat"]==p["cat"] and q["slug"]!=p["slug"]][:2] or POSTS[(i+1)%len(POSTS):(i+3)%len(POSTS)]
     disclosure=f'<p class="muted"><em>Disclosure: this guide is general education, not medical, financial or professional advice. Products and tools are discussed generically; future links may be affiliate links, meaning we may earn a commission at no extra cost to you. See our <a href="{PREFIX}/disclosure/">disclosure page</a>. We do not publish fake reviews.</em></p>' 
     checklist="".join(f"<li>{esc(t)}</li>" for t,_ in p["items"])
     words_body=f"""<p><span class="cat">{CATS[p['cat']][0]}</span></p><h1>{esc(p['title'])}</h1>
+<figure class="post-img"><img src="{cover_url(p)}" alt="{esc(p['title'])} cover illustration" width="1200" height="630"><figcaption>{esc(p['title'])} \u2014 original TOUGH G illustration.</figcaption></figure>
 <p>{esc(p['desc'])} This guide is written for real life: a working man, a normal budget, and standards that do not depend on motivation being high. Read it once, pick the two rules that fit your week, and practise them until they become automatic. A gentleman is not built by one dramatic decision; he is built by small correct choices repeated until other people call it character. Everything here is educational and original: no copied quotes, no fake product reviews, and no medical or financial promises. Where fragrance is discussed, the advice is about families, notes, occasions and application, so you can judge any bottle with your own nose instead of following hype.</p>
 {items}
 {disclosure}
@@ -131,8 +166,8 @@ for i,p in enumerate(POSTS):
 <h2>Quick checklist</h2><ul>{checklist}</ul>
 <div class="cta"><h2>The Gentleman Starter Kit</h2><p>Fragrance, grooming, style and habits checklists in one practical guide. Coming soon.</p><a class="btn" href="{PREFIX}/shop/">See the shop</a></div>
 <h2>Keep reading</h2><div class="grid">{''.join(card(q) for q in rel)}</div>"""
-    ld={"@context":"https://schema.org","@type":"Article","headline":p["title"],"description":p["desc"],"author":{"@type":"Organization","name":"TOUGH G Motivation"},"mainEntityOfPage":BASE+f"/posts/{p['slug']}/"}
-    write(f"posts/{p['slug']}/index.html",page(p["title"],p["desc"],f"/posts/{p['slug']}/",words_body,ld));urls.append(f"/posts/{p['slug']}/")
+    ld={"@context":"https://schema.org","@type":"Article","headline":p["title"],"description":p["desc"],"author":{"@type":"Organization","name":"TOUGH G Motivation"},"mainEntityOfPage":BASE+f"/posts/{p['slug']}/","image":BASE+f"/images/{p['slug']}.svg"}
+    write(f"posts/{p['slug']}/index.html",page(p["title"],p["desc"],f"/posts/{p['slug']}/",words_body,ld,img=BASE+f"/images/{p['slug']}.svg"));urls.append(f"/posts/{p['slug']}/")
 # static pages
 PAGES={
 "about":("About TOUGH G","TOUGH G Motivation is a gentleman self-improvement project: five departments — personal image (fragrance, grooming, style), financial strategy, behavioural psychology, physical performance and professional development — written in plain practical language. It grew from a Pinterest community of men who want to become sharper, calmer and more reliable. Every guide here is original and educational. We do not copy quotes, fake reviews or promise medical and financial results."),
@@ -146,6 +181,9 @@ PAGES={
 for slug,(t,txt) in PAGES.items():
     extra=f'<p><a class="btn" href="{PREFIX}/">Read the guides</a></p>' if slug=="shop" else ""
     write(f"{slug}/index.html",page(t,txt[:150],f"/{slug}/",f"<h1>{t}</h1><p>{txt}</p>{extra}"));urls.append(f"/{slug}/")
+for p in POSTS:
+    write(f"images/{p['slug']}.svg",svg_cover(p))
+    write(f"images/{p['slug']}-mid.svg",svg_cover(p,mid=True))
 write("style.css",CSS)
 write("robots.txt",f"User-agent: *\nAllow: /\nSitemap: {BASE}/sitemap.xml\n")
 if os.environ.get("WRITE_CNAME")=="1": write("CNAME",DOMAIN+"\n")
