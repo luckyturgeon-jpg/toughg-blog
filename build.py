@@ -14,25 +14,57 @@ CATS={"fragrance":("Fragrance","Men's fragrance guides: families, notes, occasio
 "habits":("Habits & Mindset","Gentleman habits, discipline, motivation and mindset."),
 "fitness":("Fitness & Discipline","Beginner fitness, training consistency and daily discipline."),
 "money":("Money Habits","Money habits, saving and building income with discipline.")}
-CSS=""":root{--bg:#141311;--panel:#1e1c19;--gold:#c9a227;--cream:#f3ead8;--muted:#b8ae9c;--line:#3a352c}
-*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--cream);font-family:Georgia,'Times New Roman',serif;line-height:1.7}
-a{color:var(--gold);text-decoration:none}a:hover{text-decoration:underline}
-header{border-bottom:2px solid var(--gold);padding:18px 20px;text-align:center;background:#100f0e}
-.logo{font-size:2rem;letter-spacing:.18em;color:var(--cream)}.logo b{color:var(--gold)}
-.tag{color:var(--muted);font-style:italic;margin:4px 0 12px}
-nav{display:flex;flex-wrap:wrap;gap:14px;justify-content:center;font-family:Arial,sans-serif;font-size:.9rem;text-transform:uppercase;letter-spacing:.08em}
-main{max-width:920px;margin:0 auto;padding:28px 20px 50px}
-.hero{text-align:center;padding:44px 16px;border:1px solid var(--line);background:linear-gradient(160deg,#221f1a,#141311);border-radius:10px;margin-bottom:30px}
-.hero h1{font-size:2.4rem;margin:.2em 0}.hero p{color:var(--muted);max-width:640px;margin:auto}
-.btn{display:inline-block;background:var(--gold);color:#141311;padding:11px 22px;border-radius:6px;font-family:Arial,sans-serif;font-weight:bold;margin-top:18px}
-.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:18px}
-.card{background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:20px}
-.card h3{margin:.3em 0}.cat{font-family:Arial,sans-serif;font-size:.75rem;text-transform:uppercase;letter-spacing:.12em;color:var(--gold)}
-.card p,.muted{color:var(--muted)}h1{line-height:1.25}h2{color:var(--gold);margin-top:1.6em}
-.cta{border:1px solid var(--gold);border-radius:10px;padding:22px;text-align:center;margin:36px 0;background:#1c1913}
-footer{border-top:1px solid var(--line);padding:26px 20px;text-align:center;color:var(--muted);font-size:.9rem}
-footer nav{margin-bottom:12px;text-transform:none;letter-spacing:0}
-@media(max-width:640px){.hero h1{font-size:1.8rem}.logo{font-size:1.5rem}main{padding:20px 14px 40px}}
+CSS=""":root{--bg:#0a0a0b;--panel:#151517;--panel2:#1c1c1f;--gold:#d4a017;--amber:#f0b429;--red:#b91c1c;--red2:#7f1d1d;--cream:#f5f0e6;--muted:#a8a29e;--line:#2e2e33}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--cream);font-family:Georgia,'Times New Roman',serif;line-height:1.75;font-size:17px}
+a{color:var(--amber);text-decoration:none}a:hover{color:#ffd25e;text-decoration:underline}
+header{border-bottom:3px solid var(--gold);padding:22px 16px 16px;text-align:center;background:linear-gradient(180deg,#000,#111113)}
+.logo{font-family:'Arial Black',Arial,sans-serif;font-size:2.6rem;font-weight:900;letter-spacing:.22em;color:var(--cream);line-height:1;text-transform:uppercase}
+.logo b{color:var(--gold)}
+.tag{color:var(--muted);font-family:Arial,sans-serif;font-size:.82rem;font-weight:bold;letter-spacing:.28em;text-transform:uppercase;margin:10px 0 16px}
+nav{display:flex;flex-wrap:wrap;gap:8px;justify-content:center;font-family:Arial,sans-serif;font-size:.85rem;font-weight:bold;text-transform:uppercase;letter-spacing:.1em}
+nav a{color:var(--cream);border:1px solid var(--line);padding:8px 14px;background:var(--panel)}
+nav a:hover{background:var(--red2);border-color:var(--red);color:#fff;text-decoration:none}
+main{max-width:980px;margin:0 auto;padding:30px 18px 56px}
+.hero{text-align:left;padding:52px 34px;border:1px solid var(--line);border-left:8px solid var(--red);background:linear-gradient(135deg,#000 0%,#17171a 55%,#2a0d0d 100%);margin-bottom:36px;position:relative}
+.hero .kicker{font-family:Arial,sans-serif;font-weight:900;letter-spacing:.34em;text-transform:uppercase;color:var(--gold);font-size:.85rem;margin:0 0 14px}
+.hero h1{font-family:'Arial Black',Arial,sans-serif;font-size:3.1rem;line-height:1.05;text-transform:uppercase;letter-spacing:.01em;margin:0 0 18px;color:#fff}
+.hero h1 span{color:var(--gold)}
+.hero p{color:#d6d0c4;max-width:680px;margin:0;font-size:1.08rem}
+.hero .rules{display:flex;flex-wrap:wrap;gap:10px;margin-top:26px;font-family:Arial,sans-serif;font-size:.8rem;font-weight:900;letter-spacing:.18em;text-transform:uppercase}
+.hero .rules span{border:1px solid var(--gold);color:var(--amber);padding:8px 12px;background:rgba(0,0,0,.55)}
+.btn{display:inline-block;background:var(--gold);color:#000;padding:14px 28px;font-family:Arial,sans-serif;font-weight:900;letter-spacing:.14em;text-transform:uppercase;margin-top:26px;border:2px solid var(--gold)}
+.btn:hover{background:transparent;color:var(--amber);text-decoration:none}
+.btn.alt{background:transparent;color:var(--cream);border-color:var(--cream);margin-left:10px}
+.btn.alt:hover{border-color:var(--red);color:#fff;background:var(--red2)}
+h1{font-family:'Arial Black',Arial,sans-serif;text-transform:uppercase;line-height:1.15;color:#fff;font-size:2.2rem}
+h2{font-family:Arial,sans-serif;font-weight:900;text-transform:uppercase;letter-spacing:.08em;color:var(--amber);margin-top:1.9em;border-left:5px solid var(--red);padding-left:12px;font-size:1.25rem}
+.section-head{font-size:1.6rem;margin:38px 0 18px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(270px,1fr));gap:16px}
+.segments{display:grid;grid-template-columns:repeat(auto-fill,minmax(270px,1fr));gap:16px;margin-bottom:10px}
+.segment{display:block;background:linear-gradient(150deg,var(--panel2),#0d0d0f);border:1px solid var(--line);border-top:6px solid var(--gold);padding:26px 22px;color:var(--cream)}
+.segment:nth-child(even){border-top-color:var(--red)}
+.segment:hover{border-color:var(--gold);text-decoration:none;background:linear-gradient(150deg,#232327,#101012)}
+.segment .num{font-family:'Arial Black',Arial,sans-serif;color:var(--red);font-size:1rem;letter-spacing:.2em}
+.segment h3{font-family:'Arial Black',Arial,sans-serif;text-transform:uppercase;font-size:1.55rem;margin:.25em 0;color:#fff;letter-spacing:.04em}
+.segment p{color:var(--muted);margin:.4em 0 14px;font-size:.98rem}
+.segment .count{font-family:Arial,sans-serif;font-weight:900;font-size:.78rem;letter-spacing:.22em;text-transform:uppercase;color:var(--amber)}
+.card{background:var(--panel);border:1px solid var(--line);border-left:5px solid var(--gold);padding:22px}
+.card:hover{border-color:var(--gold);background:var(--panel2)}
+.card h3{margin:.35em 0 .5em;font-family:Arial,sans-serif;font-size:1.18rem;line-height:1.35}
+.card h3 a{color:#fff}.card h3 a:hover{color:var(--amber);text-decoration:none}
+.cat{display:inline-block;font-family:Arial,sans-serif;font-size:.72rem;font-weight:900;text-transform:uppercase;letter-spacing:.2em;color:#000;background:var(--gold);padding:4px 9px}
+.card p,.muted{color:var(--muted)}
+.read{font-family:Arial,sans-serif;font-weight:900;font-size:.8rem;letter-spacing:.2em;text-transform:uppercase;color:var(--amber)}
+.cta{border:2px solid var(--gold);border-left:8px solid var(--red);padding:30px;text-align:center;margin:40px 0;background:linear-gradient(135deg,#000,#1a1408)}
+.cta h2{border:0;padding:0;margin-top:0}
+ul{padding-left:22px}li{margin:.35em 0}li::marker{color:var(--gold)}
+footer{border-top:3px solid var(--gold);padding:28px 18px;text-align:center;color:var(--muted);font-size:.9rem;background:#000}
+footer nav{margin-bottom:14px}
+footer nav a{border:0;background:transparent;padding:4px 8px;font-size:.8rem}
+@media(max-width:640px){body{font-size:16px}.logo{font-size:1.9rem;letter-spacing:.16em}.tag{letter-spacing:.18em;font-size:.72rem}
+.hero{padding:36px 20px}.hero h1{font-size:2.05rem}h1{font-size:1.65rem}main{padding:22px 14px 44px}
+.btn{display:block;text-align:center}.btn.alt{margin-left:0}.grid,.segments{grid-template-columns:1fr}nav a{padding:8px 10px;font-size:.78rem}}
 """
 def esc(s): return html.escape(s,quote=True)
 def page(title,desc,path,body,ld=None):
@@ -46,7 +78,7 @@ def page(title,desc,path,body,ld=None):
 <meta property="og:description" content="{esc(desc)}"><meta property="og:type" content="website">
 <meta property="og:url" content="{canon}"><meta name="twitter:card" content="summary">
 <link rel="stylesheet" href="{PREFIX}/style.css">{lds}</head><body>
-<header><div class="logo">TOUGH <b>G</b></div><p class="tag">Gentleman motivation: fragrance, grooming, style, discipline.</p>
+<header><div class="logo">TOUGH <b>G</b></div><p class="tag">Discipline &bull; Fragrance &bull; Grooming &bull; Style &bull; Money</p>
 <nav><a href="{PREFIX}/">Home</a>{nav}<a href="{PREFIX}/shop/">Shop</a><a href="{PREFIX}/about/">About</a></nav></header>
 <main>{body}</main>
 <footer><nav><a href="{PREFIX}/about/">About</a><a href="{PREFIX}/contact/">Contact</a><a href="{PREFIX}/privacy/">Privacy</a><a href="{PREFIX}/terms/">Terms</a><a href="{PREFIX}/cookies/">Cookies</a><a href="{PREFIX}/disclosure/">Disclosure</a></nav>
@@ -56,24 +88,32 @@ def write(path,content):
     os.makedirs(os.path.dirname(full),exist_ok=True)
     open(full,"w",encoding="utf-8").write(content)
 def card(p):
-    return f'<article class="card"><span class="cat">{CATS[p["cat"]][0]}</span><h3><a href="{PREFIX}/posts/{p["slug"]}/">{esc(p["title"])}</a></h3><p>{esc(p["desc"])}</p></article>'
+    return f'<article class="card"><span class="cat">{CATS[p["cat"]][0]}</span><h3><a href="{PREFIX}/posts/{p["slug"]}/">{esc(p["title"])}</a></h3><p>{esc(p["desc"])}</p><span class="read">Read the guide &rarr;</span></article>'
 urls=[]
 # home
-body=f"""<section class="hero"><h1>Become the man you respect.</h1><p>Daily gentleman motivation and practical guides: fragrance families and occasions, grooming routines, budget style, habits, fitness and money discipline. No hype, no fake reviews, just rules you can use today.</p><a class="btn" href="{PREFIX}/shop/">The Gentleman Starter Kit</a></section>
-<h2>Start here</h2><div class="grid">{''.join(card(p) for p in POSTS[:6])}</div>
-<h2>All guides</h2><div class="grid">{''.join(card(p) for p in POSTS)}</div>"""
+SEG=[("fragrance","01","Fragrance","Smell like a man with standards. Families, notes, occasions, longevity."),
+("grooming","02","Grooming","Sharp skin, hair and beard. Tools, routines, zero excuses."),
+("style","03","Style","Dress like you mean it. Capsule pieces, budget builds, fit first."),
+("habits","04","Habits & Mindset","Gentleman habits and anime-underdog discipline. Daily reps."),
+("fitness","05","Fitness","Train consistent. Beginner systems that survive real life."),
+("money","06","Money","Build, do not bleed. Saving and income discipline.")]
+segs="".join(f'<a class="segment" href="{PREFIX}/categories/{k}/"><span class="num">{n} /</span><h3>{t}</h3><p>{d}</p><span class="count">{sum(1 for p in POSTS if p["cat"]==k)} guides &rarr;</span></a>' for k,n,t,d in SEG)
+body=f"""<section class="hero"><p class="kicker">TOUGH G &mdash; Gentleman Discipline</p><h1>Become the man<br>you <span>respect.</span></h1><p>Fragrance, grooming, style, habits, fitness and money &mdash; practical rules for men who train, work and build. No hype. No fake reviews. Just standards you can use today.</p><div class="rules"><span>Discipline first</span><span>Look sharp</span><span>Smell right</span><span>Build money</span></div><a class="btn" href="{PREFIX}/categories/fragrance/">Start: Fragrance</a><a class="btn alt" href="{PREFIX}/shop/">Starter Kit</a></section>
+<h2 class="section-head">Choose your arena</h2><div class="segments">{segs}</div>
+<h2 class="section-head">Start here</h2><div class="grid">{''.join(card(p) for p in POSTS[:6])}</div>
+<h2 class="section-head">All guides</h2><div class="grid">{''.join(card(p) for p in POSTS)}</div>"""
 write("index.html",page("Gentleman Motivation, Fragrance & Style Guides","TOUGH G Motivation: gentleman habits, men's fragrance guides, grooming, style, fitness and money discipline.", "/",body,
  {"@context":"https://schema.org","@type":"WebSite","name":"TOUGH G Motivation","url":BASE+"/"}));urls.append("/")
 # categories
 for k,(name,desc) in CATS.items():
     ps=[p for p in POSTS if p["cat"]==k]
-    b=f"<h1>{name}</h1><p class='muted'>{desc}</p><div class='grid'>{''.join(card(p) for p in ps)}</div>"
+    b=f"<section class='hero'><p class='kicker'>TOUGH G / Segment</p><h1>{name}</h1><p>{desc}</p><div class='rules'><span>{len(ps)} guides</span><span>No hype</span></div></section><div class='grid'>{''.join(card(p) for p in ps)}</div>"
     write(f"categories/{k}/index.html",page(name,desc,f"/categories/{k}/",b));urls.append(f"/categories/{k}/")
 # posts
 for i,p in enumerate(POSTS):
     items="".join(f"<h2>{n}. {esc(t)}</h2><p>{esc(x)}</p>" for n,(t,x) in enumerate(p["items"],1))
     rel=[q for q in POSTS if q["cat"]==p["cat"] and q["slug"]!=p["slug"]][:2] or POSTS[(i+1)%len(POSTS):(i+3)%len(POSTS)]
-    disclosure='<p class="muted"><em>Disclosure: products and tools are discussed generically and educationally. Future links on this page may be affiliate links, meaning we may earn a commission at no extra cost to you. See our <a href="{PREFIX}/disclosure/">disclosure page</a>. We do not publish fake reviews.</em></p>' if p["cat"] in ("fragrance","grooming") else ""
+    disclosure=f'<p class="muted"><em>Disclosure: products and tools are discussed generically and educationally. Future links on this page may be affiliate links, meaning we may earn a commission at no extra cost to you. See our <a href="{PREFIX}/disclosure/">disclosure page</a>. We do not publish fake reviews.</em></p>' if p["cat"] in ("fragrance","grooming") else ""
     checklist="".join(f"<li>{esc(t)}</li>" for t,_ in p["items"])
     words_body=f"""<p><span class="cat">{CATS[p['cat']][0]}</span></p><h1>{esc(p['title'])}</h1>
 <p>{esc(p['desc'])} This guide is written for real life: a working man, a normal budget, and standards that do not depend on motivation being high. Read it once, pick the two rules that fit your week, and practise them until they become automatic. A gentleman is not built by one dramatic decision; he is built by small correct choices repeated until other people call it character. Everything here is educational and original: no copied quotes, no fake product reviews, and no medical or financial promises. Where fragrance is discussed, the advice is about families, notes, occasions and application, so you can judge any bottle with your own nose instead of following hype.</p>
