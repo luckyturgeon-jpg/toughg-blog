@@ -10,6 +10,9 @@ nav{display:flex;flex-wrap:wrap;gap:8px;justify-content:center;font-family:Arial
 nav a{color:var(--cream);border:1px solid var(--line);padding:8px 14px;background:var(--panel)}
 nav a:hover{background:var(--red2);border-color:var(--red);color:#fff;text-decoration:none}
 main{max-width:980px;margin:0 auto;padding:30px 18px 56px}
+main>p,main>ul{max-width:760px}
+a:focus-visible{outline:3px solid var(--amber);outline-offset:3px}
+::selection{background:var(--gold);color:#000}
 .hero{text-align:left;padding:52px 34px;border:1px solid var(--line);border-left:8px solid var(--red);background:linear-gradient(135deg,#000 0%,#17171a 55%,#2a0d0d 100%);margin-bottom:36px;position:relative}
 .hero .kicker{font-family:Arial,sans-serif;font-weight:900;letter-spacing:.34em;text-transform:uppercase;color:var(--gold);font-size:.85rem;margin:0 0 14px}
 .hero h1{font-family:'Arial Black',Arial,sans-serif;font-size:3.1rem;line-height:1.05;text-transform:uppercase;letter-spacing:.01em;margin:0 0 18px;color:#fff}

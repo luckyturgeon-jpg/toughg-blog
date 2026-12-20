@@ -14,7 +14,7 @@ Base: https://toughg.com (temporary github.io until toughg.com bought; then rebu
 - 09-hard-thing-first.png -> https://toughg.com/posts/30-day-discipline-challenge/
 - 10-fragrance-mistakes.png -> https://toughg.com/posts/cologne-mistakes-that-make-you-smell-cheap/
 
-## 34 post pins (titles to publish)
+## 36 post pins (titles to publish)
 - Men's Fragrance Guide | 7 Families, When to Wear Each -> https://toughg.com/posts/fragrance-families-every-man-should-know/ (board: Fragrance)
 - 5 Cologne Mistakes | Smell Expensive Instead -> https://toughg.com/posts/cologne-mistakes-that-make-you-smell-cheap/ (board: Fragrance)
 - Make Cologne Last All Day | 6 Simple Rules -> https://toughg.com/posts/make-cologne-last-all-day/ (board: Fragrance)
@@ -49,6 +49,8 @@ Base: https://toughg.com (temporary github.io until toughg.com bought; then rebu
 - Discipline When Motivation Dies | 7 Rules -> https://toughg.com/posts/discipline-when-motivation-dies-men-over-23/ (board: Habits & Mindset)
 - Summer Fragrance in Heat | 7 Rules for Men -> https://toughg.com/posts/summer-fragrance-heat-guide-men-over-23/ (board: Fragrance)
 - Body Grooming Guide | 7 Manscaping Rules -> https://toughg.com/posts/body-grooming-manscaping-guide-men-over-23/ (board: Grooming)
+- Second Income Without Quitting | 7 Rules -> https://toughg.com/posts/second-income-without-quitting-job-men-over-23/ (board: Money Habits)
+- Relationships After 23 | Communication Rules -> https://toughg.com/posts/relationships-communication-boundaries-men-over-23/ (board: Habits & Mindset)
 
 ## 10 new pins: fragrance + grooming appliances for men over 23 (titles + descriptions)
 - 3-Fragrance Rotation After 23 | Fresh, Evening, Formal -> https://toughg.com/posts/build-3-fragrance-rotation-after-23/ (board: Fragrance)
@@ -89,3 +91,7 @@ Base: https://toughg.com (temporary github.io until toughg.com bought; then rebu
   Description: Summer fragrance guide for men over 23: citrus, green and aquatic families, spray counts for heat, pulse-point placement, storage away from sun and smart reapplication. Save before your next warm-weather purchase.
 - Body Grooming Guide | 7 Manscaping Rules -> https://toughg.com/posts/body-grooming-manscaping-guide-men-over-23/ (board: Grooming)
   Description: Body grooming and manscaping guide for men over 23: guard lengths, a sensible zone-by-zone routine, tool cleaning, skin comfort basics and maintenance. Practical, no extremes — save for your next grooming session.
+- Second Income Without Quitting | 7 Rules -> https://toughg.com/posts/second-income-without-quitting-job-men-over-23/ (board: Money Habits)
+  Description: Second income without quitting your job: seven practical rules for men over 23 — audit your hours, start with a skill you own, validate with one paying customer, cap spending and protect your main income. Save for your next free evening.
+- Relationships After 23 | Communication Rules -> https://toughg.com/posts/relationships-communication-boundaries-men-over-23/ (board: Habits & Mindset)
+  Description: Relationships after 23: seven rules for respectful communication and boundaries — listen first, speak clearly, disagree without contempt, repair early and keep your standards. Original TOUGH G guide, save for calmer conversations.
