@@ -123,7 +123,7 @@ def svg_cover(p,mid=False):
         body=f'<text x="72" y="120" font-family="Arial" font-weight="bold" letter-spacing="7" font-size="27" fill="#f0b429">{cat}</text><text y="225" font-family="Arial Black,Arial" font-size="52" fill="#ffffff">{tsp}</text><rect x="70" y="520" width="180" height="10" fill="{accent}"/><text x="70" y="575" font-family="Arial" font-weight="bold" letter-spacing="5" font-size="25" fill="#a8a29e">TOUGH G \u2022 GENTLEMAN DISCIPLINE</text>'
     icon=ICONS.get(p["cat"],ICONS["habits"])
     return f'<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630"><defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#050505"/><stop offset=".6" stop-color="#17171a"/><stop offset="1" stop-color="#2a0d0d"/></linearGradient></defs><rect width="1200" height="630" fill="url(#g)"/><path d="M760 630 L1200 120 L1200 630 Z" fill="#b91c1c" opacity=".22"/><circle cx="955" cy="365" r="215" fill="none" stroke="{accent}" stroke-width="3" opacity=".55"/><circle cx="955" cy="365" r="175" fill="#000" opacity=".35"/>{icon}{body}</svg>'
-PHOTOS={"fragrance":"fragrance.svg","grooming":"grooming-barber.svg","fitness":"fitness-gym.svg","money":"money-desk.svg"}
+PHOTOS={"fragrance":"fragrance.svg","grooming":"grooming-barber.svg","fitness":"fitness-gym.svg","money":"money-desk.svg","style":"style-blazer.svg","habits":"habits-journaling.svg","professional":"professional-meeting.svg"}
 def cover_url(p): return f"{PREFIX}/images/photos/{PHOTOS[p['cat']]}" if p["cat"] in PHOTOS else f"{PREFIX}/images/{p['slug']}.svg"
 def cover_abs(p): return BASE+(f"/images/photos/{PHOTOS[p['cat']]}" if p["cat"] in PHOTOS else f"/images/{p['slug']}.svg")
 def card(p):
