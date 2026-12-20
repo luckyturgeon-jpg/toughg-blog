@@ -8,12 +8,13 @@ DOMAIN=os.environ.get("DOMAIN","toughg.com")
 BASE=os.environ.get("SITE_BASE","https://luckyturgeon-jpg.github.io/toughg-blog").rstrip("/")
 PREFIX=os.environ.get("SITE_PREFIX","/toughg-blog")
 ROOT=os.path.dirname(os.path.abspath(__file__))
-CATS={"fragrance":("Fragrance","Men's fragrance guides: families, notes, occasions, longevity and mistakes to avoid."),
-"grooming":("Grooming","Skin, hair, facial hair and daily grooming routines for men."),
-"style":("Style","Men's style, capsule wardrobes and dressing well on a budget."),
-"habits":("Habits & Mindset","Gentleman habits, discipline, motivation and mindset."),
-"fitness":("Fitness & Discipline","Beginner fitness, training consistency and daily discipline."),
-"money":("Money Habits","Money habits, saving and building income with discipline.")}
+CATS={"fragrance":("Fragrance","Image department: men's fragrance guides — families, notes, occasions, longevity and mistakes to avoid."),
+"grooming":("Grooming","Image department: skin, hair, facial hair and daily grooming routines for men."),
+"style":("Style & Image","Image department: personal image, first impressions, capsule wardrobes and dressing well on a budget."),
+"habits":("Habits & Mindset","Psychology department: gentleman habits, behavioural psychology, discipline, motivation and mindset."),
+"fitness":("Fitness & Discipline","Physical department: strength, recovery, conditioning, training consistency and daily discipline."),
+"money":("Money Habits","Finance department: cashflow, saving, debt control and building income with discipline. Education, not financial advice."),
+"professional":("Professional","Intellectual & professional department: communication, negotiation, leadership, skills and career value.")}
 CSS=""":root{--bg:#0a0a0b;--panel:#151517;--panel2:#1c1c1f;--gold:#d4a017;--amber:#f0b429;--red:#b91c1c;--red2:#7f1d1d;--cream:#f5f0e6;--muted:#a8a29e;--line:#2e2e33}
 *{box-sizing:border-box}html{scroll-behavior:smooth}
 body{margin:0;background:var(--bg);color:var(--cream);font-family:Georgia,'Times New Roman',serif;line-height:1.75;font-size:17px}
@@ -78,7 +79,7 @@ def page(title,desc,path,body,ld=None):
 <meta property="og:description" content="{esc(desc)}"><meta property="og:type" content="website">
 <meta property="og:url" content="{canon}"><meta name="twitter:card" content="summary">
 <link rel="stylesheet" href="{PREFIX}/style.css">{lds}</head><body>
-<header><div class="logo">TOUGH <b>G</b></div><p class="tag">Discipline &bull; Fragrance &bull; Grooming &bull; Style &bull; Money</p>
+<header><div class="logo">TOUGH <b>G</b></div><p class="tag">Image &bull; Money &bull; Mindset &bull; Fitness &bull; Professional</p>
 <nav><a href="{PREFIX}/">Home</a>{nav}<a href="{PREFIX}/shop/">Shop</a><a href="{PREFIX}/about/">About</a></nav></header>
 <main>{body}</main>
 <footer><nav><a href="{PREFIX}/about/">About</a><a href="{PREFIX}/contact/">Contact</a><a href="{PREFIX}/privacy/">Privacy</a><a href="{PREFIX}/terms/">Terms</a><a href="{PREFIX}/cookies/">Cookies</a><a href="{PREFIX}/disclosure/">Disclosure</a></nav>
@@ -91,14 +92,15 @@ def card(p):
     return f'<article class="card"><span class="cat">{CATS[p["cat"]][0]}</span><h3><a href="{PREFIX}/posts/{p["slug"]}/">{esc(p["title"])}</a></h3><p>{esc(p["desc"])}</p><span class="read">Read the guide &rarr;</span></article>'
 urls=[]
 # home
-SEG=[("fragrance","01","Fragrance","Smell like a man with standards. Families, notes, occasions, longevity."),
-("grooming","02","Grooming","Sharp skin, hair and beard. Tools, routines, zero excuses."),
-("style","03","Style","Dress like you mean it. Capsule pieces, budget builds, fit first."),
-("habits","04","Habits & Mindset","Gentleman habits and anime-underdog discipline. Daily reps."),
-("fitness","05","Fitness","Train consistent. Beginner systems that survive real life."),
-("money","06","Money","Build, do not bleed. Saving and income discipline.")]
+SEG=[("fragrance","01","Fragrance","IMAGE — Smell like a man with standards. Families, notes, occasions, longevity."),
+("grooming","02","Grooming","IMAGE — Sharp skin, hair and beard. Tools, routines, zero excuses."),
+("style","03","Style & Image","IMAGE — First impressions, dress like you mean it, capsule pieces, fit first."),
+("money","04","Money","FINANCE — Cashflow, saving, debt control. Build, do not bleed."),
+("habits","05","Habits & Mindset","PSYCHOLOGY — Behaviour, thinking traps, gentleman habits, daily reps."),
+("fitness","06","Fitness","PHYSICAL — Strength, recovery, conditioning. Systems that survive real life."),
+("professional","07","Professional","INTELLECTUAL — Communication, negotiation, skills and career value.")]
 segs="".join(f'<a class="segment" href="{PREFIX}/categories/{k}/"><span class="num">{n} /</span><h3>{t}</h3><p>{d}</p><span class="count">{sum(1 for p in POSTS if p["cat"]==k)} guides &rarr;</span></a>' for k,n,t,d in SEG)
-body=f"""<section class="hero"><p class="kicker">TOUGH G &mdash; Gentleman Discipline</p><h1>Become the man<br>you <span>respect.</span></h1><p>Fragrance, grooming, style, habits, fitness and money &mdash; practical rules for men who train, work and build. No hype. No fake reviews. Just standards you can use today.</p><div class="rules"><span>Discipline first</span><span>Look sharp</span><span>Smell right</span><span>Build money</span></div><a class="btn" href="{PREFIX}/categories/fragrance/">Start: Fragrance</a><a class="btn alt" href="{PREFIX}/shop/">Starter Kit</a></section>
+body=f"""<section class="hero"><p class="kicker">TOUGH G &mdash; Gentleman Discipline</p><h1>Become the man<br>you <span>respect.</span></h1><p>Image, money, mindset, fitness and professional value &mdash; five departments, practical rules for men who train, work and build. No hype. No fake reviews. Just standards you can use today.</p><div class="rules"><span>Look sharp</span><span>Build money</span><span>Think clear</span><span>Train strong</span><span>Work valuable</span></div><a class="btn" href="{PREFIX}/categories/fragrance/">Start: Fragrance</a><a class="btn alt" href="{PREFIX}/shop/">Starter Kit</a></section>
 <h2 class="section-head">Choose your arena</h2><div class="segments">{segs}</div>
 <h2 class="section-head">Start here</h2><div class="grid">{''.join(card(p) for p in POSTS[:6])}</div>
 <h2 class="section-head">All guides</h2><div class="grid">{''.join(card(p) for p in POSTS)}</div>"""
@@ -113,7 +115,7 @@ for k,(name,desc) in CATS.items():
 for i,p in enumerate(POSTS):
     items="".join(f"<h2>{n}. {esc(t)}</h2><p>{esc(x)}</p>" for n,(t,x) in enumerate(p["items"],1))
     rel=[q for q in POSTS if q["cat"]==p["cat"] and q["slug"]!=p["slug"]][:2] or POSTS[(i+1)%len(POSTS):(i+3)%len(POSTS)]
-    disclosure=f'<p class="muted"><em>Disclosure: products and tools are discussed generically and educationally. Future links on this page may be affiliate links, meaning we may earn a commission at no extra cost to you. See our <a href="{PREFIX}/disclosure/">disclosure page</a>. We do not publish fake reviews.</em></p>' if p["cat"] in ("fragrance","grooming") else ""
+    disclosure=f'<p class="muted"><em>Disclosure: this guide is general education, not medical, financial or professional advice. Products and tools are discussed generically; future links may be affiliate links, meaning we may earn a commission at no extra cost to you. See our <a href="{PREFIX}/disclosure/">disclosure page</a>. We do not publish fake reviews.</em></p>' 
     checklist="".join(f"<li>{esc(t)}</li>" for t,_ in p["items"])
     words_body=f"""<p><span class="cat">{CATS[p['cat']][0]}</span></p><h1>{esc(p['title'])}</h1>
 <p>{esc(p['desc'])} This guide is written for real life: a working man, a normal budget, and standards that do not depend on motivation being high. Read it once, pick the two rules that fit your week, and practise them until they become automatic. A gentleman is not built by one dramatic decision; he is built by small correct choices repeated until other people call it character. Everything here is educational and original: no copied quotes, no fake product reviews, and no medical or financial promises. Where fragrance is discussed, the advice is about families, notes, occasions and application, so you can judge any bottle with your own nose instead of following hype.</p>
@@ -129,7 +131,7 @@ for i,p in enumerate(POSTS):
     write(f"posts/{p['slug']}/index.html",page(p["title"],p["desc"],f"/posts/{p['slug']}/",words_body,ld));urls.append(f"/posts/{p['slug']}/")
 # static pages
 PAGES={
-"about":("About TOUGH G","TOUGH G Motivation is a gentleman self-improvement project: fragrance, grooming, style, habits, fitness and money discipline, written in plain practical language. It grew from a Pinterest community of men who want to become sharper, calmer and more reliable. Every guide here is original and educational. We do not copy quotes, fake reviews or promise medical and financial results."),
+"about":("About TOUGH G","TOUGH G Motivation is a gentleman self-improvement project: five departments — personal image (fragrance, grooming, style), financial strategy, behavioural psychology, physical performance and professional development — written in plain practical language. It grew from a Pinterest community of men who want to become sharper, calmer and more reliable. Every guide here is original and educational. We do not copy quotes, fake reviews or promise medical and financial results."),
 "contact":("Contact","Questions, corrections or business enquiries: contact TOUGH G Motivation through the Pinterest profile @aissamsiabbou. Please do not send passwords or payment details by message. We read genuine feedback and correct errors when they are shown to us."),
 "privacy":("Privacy Policy","This site is a static website. It does not require accounts. If analytics are enabled after launch, they will be used to understand which guides help readers, in aggregate. We do not sell personal data. External links lead to other websites with their own privacy policies. Contact us through Pinterest for privacy questions."),
 "terms":("Terms of Use","Content on this site is educational and provided as-is. It is not medical, financial or professional advice. Apply judgement to your own situation, test fragrance on your own skin, and consult qualified professionals for health or money decisions. Original text and design belong to TOUGH G Motivation."),

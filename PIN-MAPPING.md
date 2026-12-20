@@ -14,14 +14,14 @@ Base: https://toughg.com (temporary github.io until toughg.com bought; then rebu
 - 09-hard-thing-first.png -> https://toughg.com/posts/30-day-discipline-challenge/
 - 10-fragrance-mistakes.png -> https://toughg.com/posts/cologne-mistakes-that-make-you-smell-cheap/
 
-## 26 post pins (titles to publish)
+## 31 post pins (titles to publish)
 - Men's Fragrance Guide | 7 Families, When to Wear Each -> https://toughg.com/posts/fragrance-families-every-man-should-know/ (board: Fragrance)
 - 5 Cologne Mistakes | Smell Expensive Instead -> https://toughg.com/posts/cologne-mistakes-that-make-you-smell-cheap/ (board: Fragrance)
 - Make Cologne Last All Day | 6 Simple Rules -> https://toughg.com/posts/make-cologne-last-all-day/ (board: Fragrance)
 - 9 Gentleman Habits | They Cost Nothing -> https://toughg.com/posts/gentleman-habits-that-cost-nothing/ (board: Habits & Mindset)
 - 10-Minute Grooming Routine | 7 Basics for Men -> https://toughg.com/posts/grooming-basics-10-minute-morning-routine/ (board: Grooming)
-- 9 Pieces, 5 Outfits | Men's Capsule Wardrobe -> https://toughg.com/posts/outfits-every-man-can-build-from-9-pieces/ (board: Style)
-- Dress Stylish on a Budget | 8 Rules for Men -> https://toughg.com/posts/dress-stylish-on-a-budget/ (board: Style)
+- 9 Pieces, 5 Outfits | Men's Capsule Wardrobe -> https://toughg.com/posts/outfits-every-man-can-build-from-9-pieces/ (board: Style & Image)
+- Dress Stylish on a Budget | 8 Rules for Men -> https://toughg.com/posts/dress-stylish-on-a-budget/ (board: Style & Image)
 - 10 Quotes Before Work | Original Motivation for Men -> https://toughg.com/posts/motivation-quotes-to-read-before-work/ (board: Habits & Mindset)
 - 7 Signs You're Becoming a Gentleman -> https://toughg.com/posts/signs-youre-becoming-a-gentleman/ (board: Habits & Mindset)
 - 5 Hairstyles for Men | What to Tell Your Barber -> https://toughg.com/posts/hairstyles-that-suit-most-men/ (board: Grooming)
@@ -41,6 +41,11 @@ Base: https://toughg.com (temporary github.io until toughg.com bought; then rebu
 - Hair Clipper Basics | Home Cuts Without Regret -> https://toughg.com/posts/hair-clipper-basics-home-cuts/ (board: Grooming)
 - Make Grooming Tools Last | 7 Maintenance Habits -> https://toughg.com/posts/grooming-appliance-maintenance-that-lasts/ (board: Grooming)
 - 5 Anime Heroes | 5 Discipline Lessons for Men -> https://toughg.com/posts/anime-heroes-discipline-lessons-for-men/ (board: Habits & Mindset)
+- First Impressions | 7 Image Rules for Men -> https://toughg.com/posts/first-impressions-image-men-over-23/ (board: Style & Image)
+- Cashflow Basics | 7 Rules Before Investing -> https://toughg.com/posts/cashflow-basics-men-over-23/ (board: Money Habits)
+- 7 Thinking Traps | Psychology for Men -> https://toughg.com/posts/cognitive-distortions-men-over-23/ (board: Habits & Mindset)
+- Strength + Recovery | 7 Rules for Men -> https://toughg.com/posts/strength-recovery-men-over-23/ (board: Fitness & Discipline)
+- Communicate Like a Professional | 7 Rules -> https://toughg.com/posts/professional-communication-negotiation-men/ (board: Professional)
 
 ## 10 new pins: fragrance + grooming appliances for men over 23 (titles + descriptions)
 - 3-Fragrance Rotation After 23 | Fresh, Evening, Formal -> https://toughg.com/posts/build-3-fragrance-rotation-after-23/ (board: Fragrance)
@@ -65,3 +70,13 @@ Base: https://toughg.com (temporary github.io until toughg.com bought; then rebu
   Description: Grooming appliance maintenance for men over 23: cleaning, oiling, charging and storage habits that make trimmers, shavers and clippers last for years.
 - 5 Anime Heroes | 5 Discipline Lessons for Men -> https://toughg.com/posts/anime-heroes-discipline-lessons-for-men/ (board: Habits & Mindset)
   Description: Anime motivation for men: pride, limit-breaking, boredom discipline, leveling from weakest and underdog training — five discipline lessons from beloved anime heroes, applied to real life after 23.
+- First Impressions | 7 Image Rules for Men -> https://toughg.com/posts/first-impressions-image-men-over-23/ (board: Style & Image)
+  Description: First impressions for men over 23: seven image details you control — grooming, clothing fit, posture, eye contact, calm voice, light fragrance and consistency. Practical personal branding without pretending to be someone else.
+- Cashflow Basics | 7 Rules Before Investing -> https://toughg.com/posts/cashflow-basics-men-over-23/ (board: Money Habits)
+  Description: Cashflow basics for men over 23: track money in and out, cover essentials, build a starter emergency buffer, attack expensive debt and save first. Financial education in plain language — not personal financial advice.
+- 7 Thinking Traps | Psychology for Men -> https://toughg.com/posts/cognitive-distortions-men-over-23/ (board: Habits & Mindset)
+  Description: Seven cognitive distortions that sabotage men over 23: catastrophising, black-and-white thinking, mind reading, emotional reasoning, overgeneralising, labelling and discounting wins — with a practical evidence check for each.
+- Strength + Recovery | 7 Rules for Men -> https://toughg.com/posts/strength-recovery-men-over-23/ (board: Fitness & Discipline)
+  Description: Strength and recovery for men over 23: progressive overload, training frequency, protein, sleep, daily walking, mobility and planned easier weeks. Sustainable physical performance without extreme routines or medical claims.
+- Communicate Like a Professional | 7 Rules -> https://toughg.com/posts/professional-communication-negotiation-men/ (board: Professional)
+  Description: Professional communication for men over 23: clear writing, active listening, meeting discipline, boundaries, feedback and calm negotiation basics — skills that raise your value at work and in business.
