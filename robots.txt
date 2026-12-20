@@ -1,3 +1,3 @@
 User-agent: *
 Allow: /
-Sitemap: https://luckyturgeon-jpg.github.io/toughg-blog/sitemap.xml
+Sitemap: https://toughg.com/sitemap.xml
