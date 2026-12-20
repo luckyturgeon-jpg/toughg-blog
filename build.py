@@ -123,9 +123,11 @@ def svg_cover(p,mid=False):
         body=f'<text x="72" y="120" font-family="Arial" font-weight="bold" letter-spacing="7" font-size="27" fill="#f0b429">{cat}</text><text y="225" font-family="Arial Black,Arial" font-size="52" fill="#ffffff">{tsp}</text><rect x="70" y="520" width="180" height="10" fill="{accent}"/><text x="70" y="575" font-family="Arial" font-weight="bold" letter-spacing="5" font-size="25" fill="#a8a29e">TOUGH G \u2022 GENTLEMAN DISCIPLINE</text>'
     icon=ICONS.get(p["cat"],ICONS["habits"])
     return f'<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630"><defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#050505"/><stop offset=".6" stop-color="#17171a"/><stop offset="1" stop-color="#2a0d0d"/></linearGradient></defs><rect width="1200" height="630" fill="url(#g)"/><path d="M760 630 L1200 120 L1200 630 Z" fill="#b91c1c" opacity=".22"/><circle cx="955" cy="365" r="215" fill="none" stroke="{accent}" stroke-width="3" opacity=".55"/><circle cx="955" cy="365" r="175" fill="#000" opacity=".35"/>{icon}{body}</svg>'
-def cover_url(p): return f"{PREFIX}/images/{p['slug']}.svg"
+PHOTOS={"fragrance":"fragrance.svg","grooming":"grooming-barber.svg","fitness":"fitness-gym.svg","money":"money-desk.svg"}
+def cover_url(p): return f"{PREFIX}/images/photos/{PHOTOS[p['cat']]}" if p["cat"] in PHOTOS else f"{PREFIX}/images/{p['slug']}.svg"
+def cover_abs(p): return BASE+(f"/images/photos/{PHOTOS[p['cat']]}" if p["cat"] in PHOTOS else f"/images/{p['slug']}.svg")
 def card(p):
-    return f'<article class="card"><a href="{PREFIX}/posts/{p["slug"]}/"><img class="cover" src="{cover_url(p)}" alt="{esc(p["title"])} cover illustration" loading="lazy" width="1200" height="630"></a><div class="card-body"><span class="cat">{CATS[p["cat"]][0]}</span><h3><a href="{PREFIX}/posts/{p["slug"]}/">{esc(p["title"])}</a></h3><p>{esc(p["desc"])}</p><span class="read">Read the guide &rarr;</span></div></article>'
+    return f'<article class="card"><a href="{PREFIX}/posts/{p["slug"]}/"><img class="cover" src="{cover_url(p)}" alt="{esc(p["title"])} cover image" loading="lazy" width="1200" height="630"></a><div class="card-body"><span class="cat">{CATS[p["cat"]][0]}</span><h3><a href="{PREFIX}/posts/{p["slug"]}/">{esc(p["title"])}</a></h3><p>{esc(p["desc"])}</p><span class="read">Read the guide &rarr;</span></div></article>'
 urls=[]
 # home
 SEG=[("fragrance","01","Fragrance","IMAGE — Smell like a man with standards. Families, notes, occasions, longevity."),
@@ -135,7 +137,7 @@ SEG=[("fragrance","01","Fragrance","IMAGE — Smell like a man with standards. F
 ("habits","05","Habits & Mindset","PSYCHOLOGY — Behaviour, thinking traps, gentleman habits, daily reps."),
 ("fitness","06","Fitness","PHYSICAL — Strength, recovery, conditioning. Systems that survive real life."),
 ("professional","07","Professional","INTELLECTUAL — Communication, negotiation, skills and career value.")]
-segs="".join(f'<a class="segment" href="{PREFIX}/categories/{k}/"><img src="{cover_url(next(p for p in POSTS if p["cat"]==k))}" alt="{t} cover illustration" loading="lazy" width="1200" height="630"><span class="num">{n} /</span><h3>{t}</h3><p>{d}</p><span class="count">{sum(1 for p in POSTS if p["cat"]==k)} guides &rarr;</span></a>' for k,n,t,d in SEG)
+segs="".join(f'<a class="segment" href="{PREFIX}/categories/{k}/"><img src="{cover_url(next(p for p in POSTS if p["cat"]==k))}" alt="{t} cover image" loading="lazy" width="1200" height="630"><span class="num">{n} /</span><h3>{t}</h3><p>{d}</p><span class="count">{sum(1 for p in POSTS if p["cat"]==k)} guides &rarr;</span></a>' for k,n,t,d in SEG)
 body=f"""<section class="hero"><p class="kicker">TOUGH G &mdash; Gentleman Discipline</p><h1>Become the man<br>you <span>respect.</span></h1><p>Image, money, mindset, fitness and professional value &mdash; five departments, practical rules for men who train, work and build. No hype. No fake reviews. Just standards you can use today.</p><div class="rules"><span>Look sharp</span><span>Build money</span><span>Think clear</span><span>Train strong</span><span>Work valuable</span></div><a class="btn" href="{PREFIX}/categories/fragrance/">Start: Fragrance</a><a class="btn alt" href="{PREFIX}/shop/">Starter Kit</a></section>
 <h2 class="section-head">Choose your arena</h2><div class="segments">{segs}</div>
 <h2 class="section-head">Start here</h2><div class="grid">{''.join(card(p) for p in POSTS[:6])}</div>
@@ -156,7 +158,7 @@ for i,p in enumerate(POSTS):
     disclosure=f'<p class="muted"><em>Disclosure: this guide is general education, not medical, financial or professional advice. Products and tools are discussed generically; future links may be affiliate links, meaning we may earn a commission at no extra cost to you. See our <a href="{PREFIX}/disclosure/">disclosure page</a>. We do not publish fake reviews.</em></p>' 
     checklist="".join(f"<li>{esc(t)}</li>" for t,_ in p["items"])
     words_body=f"""<p><span class="cat">{CATS[p['cat']][0]}</span></p><h1>{esc(p['title'])}</h1>
-<figure class="post-img"><img src="{cover_url(p)}" alt="{esc(p['title'])} cover illustration" width="1200" height="630"><figcaption>{esc(p['title'])} \u2014 original TOUGH G illustration.</figcaption></figure>
+<figure class="post-img"><img src="{cover_url(p)}" alt="{esc(p['title'])} cover image" width="1200" height="630"><figcaption>{esc(p['title'])} \u2014 original TOUGH G illustration.</figcaption></figure>
 <p>{esc(p['desc'])} This guide is written for real life: a working man, a normal budget, and standards that do not depend on motivation being high. Read it once, pick the two rules that fit your week, and practise them until they become automatic. A gentleman is not built by one dramatic decision; he is built by small correct choices repeated until other people call it character. Everything here is educational and original: no copied quotes, no fake product reviews, and no medical or financial promises. Where fragrance is discussed, the advice is about families, notes, occasions and application, so you can judge any bottle with your own nose instead of following hype.</p>
 {items}
 {disclosure}
@@ -166,8 +168,8 @@ for i,p in enumerate(POSTS):
 <h2>Quick checklist</h2><ul>{checklist}</ul>
 <div class="cta"><h2>The Gentleman Starter Kit</h2><p>Fragrance, grooming, style and habits checklists in one practical guide. Coming soon.</p><a class="btn" href="{PREFIX}/shop/">See the shop</a></div>
 <h2>Keep reading</h2><div class="grid">{''.join(card(q) for q in rel)}</div>"""
-    ld={"@context":"https://schema.org","@type":"Article","headline":p["title"],"description":p["desc"],"author":{"@type":"Organization","name":"TOUGH G Motivation"},"mainEntityOfPage":BASE+f"/posts/{p['slug']}/","image":BASE+f"/images/{p['slug']}.svg"}
-    write(f"posts/{p['slug']}/index.html",page(p["title"],p["desc"],f"/posts/{p['slug']}/",words_body,ld,img=BASE+f"/images/{p['slug']}.svg"));urls.append(f"/posts/{p['slug']}/")
+    ld={"@context":"https://schema.org","@type":"Article","headline":p["title"],"description":p["desc"],"author":{"@type":"Organization","name":"TOUGH G Motivation"},"mainEntityOfPage":BASE+f"/posts/{p['slug']}/","image":cover_abs(p)}
+    write(f"posts/{p['slug']}/index.html",page(p["title"],p["desc"],f"/posts/{p['slug']}/",words_body,ld,img=cover_abs(p)));urls.append(f"/posts/{p['slug']}/")
 # static pages
 PAGES={
 "about":("About TOUGH G","TOUGH G Motivation is a gentleman self-improvement project: five departments — personal image (fragrance, grooming, style), financial strategy, behavioural psychology, physical performance and professional development — written in plain practical language. It grew from a Pinterest community of men who want to become sharper, calmer and more reliable. Every guide here is original and educational. We do not copy quotes, fake reviews or promise medical and financial results."),
