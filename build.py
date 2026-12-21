@@ -128,7 +128,7 @@ PHOTOS={"fragrance":"fragrance.svg","grooming":"grooming-barber.svg","fitness":"
 def cover_url(p): return f"{PREFIX}/images/photos/{p['cover']}" if p.get("cover") else (f"{PREFIX}/images/photos/{PHOTOS[p['cat']]}" if p["cat"] in PHOTOS else f"{PREFIX}/images/{p['slug']}.svg")
 def cover_abs(p): return BASE+(f"/images/photos/{p['cover']}" if p.get("cover") else (f"/images/photos/{PHOTOS[p['cat']]}" if p["cat"] in PHOTOS else f"/images/{p['slug']}.svg"))
 def card(p):
-    return f'<article class="card"><a href="{PREFIX}/posts/{p["slug"]}/"><img class="cover" src="{cover_url(p)}" alt="{esc(p["title"])} cover image" loading="lazy" width="1200" height="630"></a><div class="card-body"><span class="cat">{CATS[p["cat"]][0]}</span><h3><a href="{PREFIX}/posts/{p["slug"]}/">{esc(p["title"])}</a></h3><p>{esc(p["desc"])}</p><span class="read">Read the guide &rarr;</span></div></article>'
+    return f'<article class="card"><a href="{PREFIX}/posts/{p["slug"]}/"><img class="cover" src="{cover_url(p)}" alt="{esc(p["title"])} cover image" loading="lazy" width="1200" height="630"></a><div class="card-body"><span class="cat">{CATS[p["cat"]][0]}</span><h3><a href="{PREFIX}/posts/{p["slug"]}/">{esc(p["title"])}</a></h3><p>{esc(p["desc"])}</p><a class="read" href="{PREFIX}/posts/{p["slug"]}/">Read the guide &rarr;</a></div></article>'
 urls=[]
 # home
 SEG=[("fragrance","01","Fragrance","IMAGE — Smell like a man with standards. Families, notes, occasions, longevity."),
