@@ -63,6 +63,8 @@ h2{font-family:Arial,sans-serif;font-weight:900;text-transform:uppercase;letter-
 .card img.cover{width:100%;aspect-ratio:1200/630;object-fit:cover;display:block;border-bottom:3px solid var(--gold)}
 figure.post-img{margin:28px 0}figure.post-img img{width:100%;height:auto;display:block;border:1px solid var(--line);border-bottom:4px solid var(--gold)}
 figure.post-img figcaption{color:var(--muted);font-family:Arial,sans-serif;font-size:.85rem;padding:10px 4px 0}
+figure.item-img{max-width:420px;margin:22px auto}figure.item-img img{width:100%;height:auto;display:block;border:1px solid var(--line);border-bottom:4px solid var(--gold)}
+figure.item-img figcaption{color:var(--muted);font-family:Arial,sans-serif;font-size:.85rem;padding:10px 4px 0;text-align:center}
 .segment img{width:100%;aspect-ratio:1200/630;object-fit:cover;display:block;margin:-26px -22px 16px;width:calc(100% + 44px);max-width:none}
 .read{font-family:Arial,sans-serif;font-weight:900;font-size:.8rem;letter-spacing:.2em;text-transform:uppercase;color:var(--amber)}
 .cta{border:2px solid var(--gold);border-left:8px solid var(--red);padding:30px;text-align:center;margin:40px 0;background:linear-gradient(135deg,#000,#1a1408)}
@@ -155,7 +157,15 @@ for i,p in enumerate(POSTS):
     half=max(1,len(p["items"])//2)
     mid_src=f"{PREFIX}/images/photos/{p['mid']}" if p.get("mid") else f"{PREFIX}/images/{p['slug']}-mid.svg"
     midfig=f'<figure class="post-img"><img src="{mid_src}" alt="{esc(p["title"])} system illustration" loading="lazy" width="1200" height="630"><figcaption>The system at a glance \u2014 original TOUGH G illustration.</figcaption></figure>'
-    items="".join((midfig if n==half+1 else "")+f"<h2>{n}. {esc(t)}</h2><p>{esc(x)}</p>" for n,(t,x) in enumerate(p["items"],1))
+    imgs=p.get("item_images") or []
+    def itemfig(n):
+        if n-1>=len(imgs) or not imgs[n-1]: return ""
+        f,cap=imgs[n-1]
+        return f'<figure class="item-img"><img src="{PREFIX}/images/photos/{f}" alt="{esc(cap)}" loading="lazy"><figcaption>{esc(cap)} \u2014 original TOUGH G illustration.</figcaption></figure>'
+    items="".join((midfig if n==half+1 else "")+f"<h2>{n}. {esc(t)}</h2>"+itemfig(n)+f"<p>{esc(x)}</p>" for n,(t,x) in enumerate(p["items"],1))
+    if p.get("links"):
+        by={q["slug"]:q for q in POSTS}
+        items+="<h2>Related TOUGH G guides</h2><ul>"+"".join(f'<li><a href="{PREFIX}/posts/{s}/">{esc(by[s]["title"])}</a></li>' for s in p["links"] if s in by)+"</ul>"
     rel=[q for q in POSTS if q["cat"]==p["cat"] and q["slug"]!=p["slug"]][:2] or POSTS[(i+1)%len(POSTS):(i+3)%len(POSTS)]
     disclosure=f'<p class="muted"><em>Disclosure: this guide is general education, not medical, financial or professional advice. Products and tools are discussed generically; future links may be affiliate links, meaning we may earn a commission at no extra cost to you. See our <a href="{PREFIX}/disclosure/">disclosure page</a>. We do not publish fake reviews.</em></p>' 
     checklist="".join(f"<li>{esc(t)}</li>" for t,_ in p["items"])

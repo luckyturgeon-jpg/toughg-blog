@@ -14,7 +14,7 @@ Base: https://toughg.com (temporary github.io until toughg.com bought; then rebu
 - 09-hard-thing-first.png -> https://toughg.com/posts/30-day-discipline-challenge/
 - 10-fragrance-mistakes.png -> https://toughg.com/posts/cologne-mistakes-that-make-you-smell-cheap/
 
-## 37 post pins (titles to publish)
+## 47 post pins (titles to publish)
 - Men's Fragrance Guide | 7 Families, When to Wear Each -> https://toughg.com/posts/fragrance-families-every-man-should-know/ (board: Fragrance)
 - 5 Cologne Mistakes | Smell Expensive Instead -> https://toughg.com/posts/cologne-mistakes-that-make-you-smell-cheap/ (board: Fragrance)
 - Make Cologne Last All Day | 6 Simple Rules -> https://toughg.com/posts/make-cologne-last-all-day/ (board: Fragrance)
@@ -52,6 +52,16 @@ Base: https://toughg.com (temporary github.io until toughg.com bought; then rebu
 - Second Income Without Quitting | 7 Rules -> https://toughg.com/posts/second-income-without-quitting-job-men-over-23/ (board: Money Habits)
 - Relationships After 23 | Communication Rules -> https://toughg.com/posts/relationships-communication-boundaries-men-over-23/ (board: Habits & Mindset)
 - How to Smell Good All Day | Layering Routine for Men -> https://toughg.com/posts/how-to-smell-good-all-day-men-over-23/ (board: Fragrance)
+- Negotiation Scripts | 7 Lines That Hold Your Price -> https://toughg.com/posts/negotiation-scripts-men-over-23/ (board: Professional)
+- Emails People Answer | 7 Rules for Men -> https://toughg.com/posts/emails-people-answer-men-over-23/ (board: Professional)
+- Speak Clearly in Meetings | 7 Rules -> https://toughg.com/posts/speak-clearly-meetings-men-over-23/ (board: Professional)
+- Personal Brand at Work | 7 Rules for Men -> https://toughg.com/posts/personal-brand-at-work-men-over-23/ (board: Professional)
+- Time Management for Shift Workers | 7 Rules -> https://toughg.com/posts/time-management-shift-workers-men-over-23/ (board: Professional)
+- Leadership Without a Title | 7 Rules -> https://toughg.com/posts/leadership-without-title-men-over-23/ (board: Professional)
+- Progressive Overload Basics | 7 Rules -> https://toughg.com/posts/progressive-overload-basics-men-over-23/ (board: Fitness & Discipline)
+- Protein Without Supplement Hype | 7 Rules -> https://toughg.com/posts/protein-without-supplements-men-over-23/ (board: Fitness & Discipline)
+- Sleep for Shift Workers | 7 Rules for Men -> https://toughg.com/posts/sleep-recovery-shift-workers-men-over-23/ (board: Fitness & Discipline)
+- 10-Minute Mobility Routine | 7 Moves -> https://toughg.com/posts/mobility-10-minute-routine-men-over-23/ (board: Fitness & Discipline)
 
 ## 10 new pins: fragrance + grooming appliances for men over 23 (titles + descriptions)
 - 3-Fragrance Rotation After 23 | Fresh, Evening, Formal -> https://toughg.com/posts/build-3-fragrance-rotation-after-23/ (board: Fragrance)
@@ -98,3 +108,23 @@ Base: https://toughg.com (temporary github.io until toughg.com bought; then rebu
   Description: Relationships after 23: seven rules for respectful communication and boundaries — listen first, speak clearly, disagree without contempt, repair early and keep your standards. Original TOUGH G guide, save for calmer conversations.
 - How to Smell Good All Day | Layering Routine for Men -> https://toughg.com/posts/how-to-smell-good-all-day-men-over-23/ (board: Fragrance)
   Description: How to smell good all day after 23: the layering order that works — shower, deodorant, unscented moisturiser, fragrance on pulse points, clean clothes and one smart top-up. Save this routine before your next long day.
+- Negotiation Scripts | 7 Lines That Hold Your Price -> https://toughg.com/posts/negotiation-scripts-men-over-23/ (board: Professional)
+  Description: Stop improvising when money is on the table. Seven exact scripts men over 23 can use for a salary raise, client pushback, rent, buying, scope creep, deadlines and walking away. Calm, direct lines that protect your price and your time without burning the relationship. Save this before your next hard conversation.
+- Emails People Answer | 7 Rules for Men -> https://toughg.com/posts/emails-people-answer-men-over-23/ (board: Professional)
+  Description: Busy people do not ignore good emails, they ignore unclear ones. Seven practical rules for men over 23: subject lines that get opened, a first line that states the point, one clear ask, follow-up timing and scripts, delivering bad news, thank-you notes that build credit, and a simple inbox system. Write less, get answered more.
+- Speak Clearly in Meetings | 7 Rules -> https://toughg.com/posts/speak-clearly-meetings-men-over-23/ (board: Professional)
+  Description: You do not need to talk more in meetings, you need to land one clear point. Seven rules for men over 23: prepare your point before you enter, use a 30-second structure, control pace and voice, disagree without heat, handle interruptions calmly, summarise decisions out loud, and send the follow-up note that makes it real. Speak less, be remembered more.
+- Personal Brand at Work | 7 Rules for Men -> https://toughg.com/posts/personal-brand-at-work-men-over-23/ (board: Professional)
+  Description: Your personal brand at work is what people say about you when you leave the room. Seven direct rules for men over 23: protect your reputation, stay consistent, keep visible proof of results, clean up your online profile, dress and smell the same standard daily, build a real network, and skip the fake guru act. Save this for your next shift.
+- Time Management for Shift Workers | 7 Rules -> https://toughg.com/posts/time-management-shift-workers-men-over-23/ (board: Professional)
+  Description: Shift work wrecks ordinary routines, so stop copying office schedules. Seven rules for men over 23 on rotating hours: anchor your sleep, plan the week around the rota, fix training slots that survive late finishes, batch money and admin, learn in small gaps, protect days off properly, and manage energy, not just hours. Save this before your next rota lands.
+- Leadership Without a Title | 7 Rules -> https://toughg.com/posts/leadership-without-title-men-over-23/ (board: Professional)
+  Description: You do not need a manager title to lead. Seven rules for men over 23 who want respect and promotion: own problems instead of passing them on, stay calm under pressure, train newer colleagues properly, hold standards when nobody watches, share credit and take blame fairly, manage up with solutions, and build a visible case for the next role. Save this for your next shift.
+- Progressive Overload Basics | 7 Rules -> https://toughg.com/posts/progressive-overload-basics-men-over-23/ (board: Fitness & Discipline)
+  Description: Stop guessing in the gym. Seven practical progressive overload rules for men over 23: keep a logbook, use double progression, add weight only when form holds, break plateaus without ego lifting, spot deload signals early, and follow an 8-week example with real numbers. Built for busy men who want steady strength without wasting time or money.
+- Protein Without Supplement Hype | 7 Rules -> https://toughg.com/posts/protein-without-supplements-men-over-23/ (board: Fitness & Discipline)
+  Description: You do not need a cupboard of powders to build muscle after 23. Seven food-first protein rules for busy men: anchor every meal, use budget proteins that actually fill you up, handle eating out and shift meals, read labels without being fooled, and treat powder as convenience only. Practical, affordable, and built for real schedules, real appetites, and a real grocery budget.
+- Sleep for Shift Workers | 7 Rules for Men -> https://toughg.com/posts/sleep-recovery-shift-workers-men-over-23/ (board: Fitness & Discipline)
+  Description: Irregular hours do not have to wreck your training, mood, or energy. Seven sleep and recovery rules for men over 23 who work shifts: protect an anchor sleep block, use light on purpose, nap without ruining the night, time caffeine properly, place training where recovery allows, avoid the days-off trap, and build a wind-down that works at any hour.
+- 10-Minute Mobility Routine | 7 Moves -> https://toughg.com/posts/mobility-10-minute-routine-men-over-23/ (board: Fitness & Discipline)
+  Description: Stiff hips, tight ankles, rounded shoulders? This gentle 10-minute mobility routine for men over 23 needs no equipment: seven moves for hips, ankles, thoracic spine, shoulders and neck, plus breathing to finish. Attach it to a daily cue, move slowly, stop if anything hurts, and keep your body ready for training, work, and life without spending money.
