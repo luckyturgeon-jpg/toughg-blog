@@ -125,8 +125,8 @@ def svg_cover(p,mid=False):
     icon=ICONS.get(p["cat"],ICONS["habits"])
     return f'<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630"><defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#050505"/><stop offset=".6" stop-color="#17171a"/><stop offset="1" stop-color="#2a0d0d"/></linearGradient></defs><rect width="1200" height="630" fill="url(#g)"/><path d="M760 630 L1200 120 L1200 630 Z" fill="#b91c1c" opacity=".22"/><circle cx="955" cy="365" r="215" fill="none" stroke="{accent}" stroke-width="3" opacity=".55"/><circle cx="955" cy="365" r="175" fill="#000" opacity=".35"/>{icon}{body}</svg>'
 PHOTOS={"fragrance":"fragrance.svg","grooming":"grooming-barber.svg","fitness":"fitness-gym.svg","money":"money-desk.svg","style":"style-blazer.svg","habits":"habits-journaling.svg","professional":"professional-meeting.svg"}
-def cover_url(p): return f"{PREFIX}/images/photos/{PHOTOS[p['cat']]}" if p["cat"] in PHOTOS else f"{PREFIX}/images/{p['slug']}.svg"
-def cover_abs(p): return BASE+(f"/images/photos/{PHOTOS[p['cat']]}" if p["cat"] in PHOTOS else f"/images/{p['slug']}.svg")
+def cover_url(p): return f"{PREFIX}/images/photos/{p['cover']}" if p.get("cover") else (f"{PREFIX}/images/photos/{PHOTOS[p['cat']]}" if p["cat"] in PHOTOS else f"{PREFIX}/images/{p['slug']}.svg")
+def cover_abs(p): return BASE+(f"/images/photos/{p['cover']}" if p.get("cover") else (f"/images/photos/{PHOTOS[p['cat']]}" if p["cat"] in PHOTOS else f"/images/{p['slug']}.svg"))
 def card(p):
     return f'<article class="card"><a href="{PREFIX}/posts/{p["slug"]}/"><img class="cover" src="{cover_url(p)}" alt="{esc(p["title"])} cover image" loading="lazy" width="1200" height="630"></a><div class="card-body"><span class="cat">{CATS[p["cat"]][0]}</span><h3><a href="{PREFIX}/posts/{p["slug"]}/">{esc(p["title"])}</a></h3><p>{esc(p["desc"])}</p><span class="read">Read the guide &rarr;</span></div></article>'
 urls=[]
@@ -153,7 +153,8 @@ for k,(name,desc) in CATS.items():
 # posts
 for i,p in enumerate(POSTS):
     half=max(1,len(p["items"])//2)
-    midfig=f'<figure class="post-img"><img src="{PREFIX}/images/{p["slug"]}-mid.svg" alt="{esc(p["title"])} system illustration" loading="lazy" width="1200" height="630"><figcaption>The system at a glance \u2014 original TOUGH G illustration.</figcaption></figure>'
+    mid_src=f"{PREFIX}/images/photos/{p['mid']}" if p.get("mid") else f"{PREFIX}/images/{p['slug']}-mid.svg"
+    midfig=f'<figure class="post-img"><img src="{mid_src}" alt="{esc(p["title"])} system illustration" loading="lazy" width="1200" height="630"><figcaption>The system at a glance \u2014 original TOUGH G illustration.</figcaption></figure>'
     items="".join((midfig if n==half+1 else "")+f"<h2>{n}. {esc(t)}</h2><p>{esc(x)}</p>" for n,(t,x) in enumerate(p["items"],1))
     rel=[q for q in POSTS if q["cat"]==p["cat"] and q["slug"]!=p["slug"]][:2] or POSTS[(i+1)%len(POSTS):(i+3)%len(POSTS)]
     disclosure=f'<p class="muted"><em>Disclosure: this guide is general education, not medical, financial or professional advice. Products and tools are discussed generically; future links may be affiliate links, meaning we may earn a commission at no extra cost to you. See our <a href="{PREFIX}/disclosure/">disclosure page</a>. We do not publish fake reviews.</em></p>' 

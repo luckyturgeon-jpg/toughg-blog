@@ -14,7 +14,7 @@ Base: https://toughg.com (temporary github.io until toughg.com bought; then rebu
 - 09-hard-thing-first.png -> https://toughg.com/posts/30-day-discipline-challenge/
 - 10-fragrance-mistakes.png -> https://toughg.com/posts/cologne-mistakes-that-make-you-smell-cheap/
 
-## 36 post pins (titles to publish)
+## 37 post pins (titles to publish)
 - Men's Fragrance Guide | 7 Families, When to Wear Each -> https://toughg.com/posts/fragrance-families-every-man-should-know/ (board: Fragrance)
 - 5 Cologne Mistakes | Smell Expensive Instead -> https://toughg.com/posts/cologne-mistakes-that-make-you-smell-cheap/ (board: Fragrance)
 - Make Cologne Last All Day | 6 Simple Rules -> https://toughg.com/posts/make-cologne-last-all-day/ (board: Fragrance)
@@ -51,6 +51,7 @@ Base: https://toughg.com (temporary github.io until toughg.com bought; then rebu
 - Body Grooming Guide | 7 Manscaping Rules -> https://toughg.com/posts/body-grooming-manscaping-guide-men-over-23/ (board: Grooming)
 - Second Income Without Quitting | 7 Rules -> https://toughg.com/posts/second-income-without-quitting-job-men-over-23/ (board: Money Habits)
 - Relationships After 23 | Communication Rules -> https://toughg.com/posts/relationships-communication-boundaries-men-over-23/ (board: Habits & Mindset)
+- How to Smell Good All Day | Layering Routine for Men -> https://toughg.com/posts/how-to-smell-good-all-day-men-over-23/ (board: Fragrance)
 
 ## 10 new pins: fragrance + grooming appliances for men over 23 (titles + descriptions)
 - 3-Fragrance Rotation After 23 | Fresh, Evening, Formal -> https://toughg.com/posts/build-3-fragrance-rotation-after-23/ (board: Fragrance)
@@ -95,3 +96,5 @@ Base: https://toughg.com (temporary github.io until toughg.com bought; then rebu
   Description: Second income without quitting your job: seven practical rules for men over 23 — audit your hours, start with a skill you own, validate with one paying customer, cap spending and protect your main income. Save for your next free evening.
 - Relationships After 23 | Communication Rules -> https://toughg.com/posts/relationships-communication-boundaries-men-over-23/ (board: Habits & Mindset)
   Description: Relationships after 23: seven rules for respectful communication and boundaries — listen first, speak clearly, disagree without contempt, repair early and keep your standards. Original TOUGH G guide, save for calmer conversations.
+- How to Smell Good All Day | Layering Routine for Men -> https://toughg.com/posts/how-to-smell-good-all-day-men-over-23/ (board: Fragrance)
+  Description: How to smell good all day after 23: the layering order that works — shower, deodorant, unscented moisturiser, fragrance on pulse points, clean clothes and one smart top-up. Save this routine before your next long day.
