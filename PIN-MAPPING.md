@@ -14,7 +14,7 @@ Base: https://toughg.com (temporary github.io until toughg.com bought; then rebu
 - 09-hard-thing-first.png -> https://toughg.com/posts/30-day-discipline-challenge/
 - 10-fragrance-mistakes.png -> https://toughg.com/posts/cologne-mistakes-that-make-you-smell-cheap/
 
-## 47 post pins (titles to publish)
+## 48 post pins (titles to publish)
 - Men's Fragrance Guide | 7 Families, When to Wear Each -> https://toughg.com/posts/fragrance-families-every-man-should-know/ (board: Fragrance)
 - 5 Cologne Mistakes | Smell Expensive Instead -> https://toughg.com/posts/cologne-mistakes-that-make-you-smell-cheap/ (board: Fragrance)
 - Make Cologne Last All Day | 6 Simple Rules -> https://toughg.com/posts/make-cologne-last-all-day/ (board: Fragrance)
@@ -52,6 +52,7 @@ Base: https://toughg.com (temporary github.io until toughg.com bought; then rebu
 - Second Income Without Quitting | 7 Rules -> https://toughg.com/posts/second-income-without-quitting-job-men-over-23/ (board: Money Habits)
 - Relationships After 23 | Communication Rules -> https://toughg.com/posts/relationships-communication-boundaries-men-over-23/ (board: Habits & Mindset)
 - How to Smell Good All Day | Layering Routine for Men -> https://toughg.com/posts/how-to-smell-good-all-day-men-over-23/ (board: Fragrance)
+- Best Perfumes for Every Occasion | 5 Scents Men Need -> https://toughg.com/posts/best-perfumes-for-every-occasion-men-over-23/ (board: Fragrance)
 - Negotiation Scripts | 7 Lines That Hold Your Price -> https://toughg.com/posts/negotiation-scripts-men-over-23/ (board: Professional)
 - Emails People Answer | 7 Rules for Men -> https://toughg.com/posts/emails-people-answer-men-over-23/ (board: Professional)
 - Speak Clearly in Meetings | 7 Rules -> https://toughg.com/posts/speak-clearly-meetings-men-over-23/ (board: Professional)
@@ -108,6 +109,8 @@ Base: https://toughg.com (temporary github.io until toughg.com bought; then rebu
   Description: Relationships after 23: seven rules for respectful communication and boundaries — listen first, speak clearly, disagree without contempt, repair early and keep your standards. Original TOUGH G guide, save for calmer conversations.
 - How to Smell Good All Day | Layering Routine for Men -> https://toughg.com/posts/how-to-smell-good-all-day-men-over-23/ (board: Fragrance)
   Description: How to smell good all day after 23: the layering order that works — shower, deodorant, unscented moisturiser, fragrance on pulse points, clean clothes and one smart top-up. Save this routine before your next long day.
+- Best Perfumes for Every Occasion | 5 Scents Men Need -> https://toughg.com/posts/best-perfumes-for-every-occasion-men-over-23/ (board: Fragrance)
+  Description: Best perfumes for every occasion for men over 23: the five scent roles that cover office, date night, fresh daily wear, formal evenings and summer heat, with families, notes, spray counts, longevity and what to avoid. Save this grid before your next bottle.
 - Negotiation Scripts | 7 Lines That Hold Your Price -> https://toughg.com/posts/negotiation-scripts-men-over-23/ (board: Professional)
   Description: Stop improvising when money is on the table. Seven exact scripts men over 23 can use for a salary raise, client pushback, rent, buying, scope creep, deadlines and walking away. Calm, direct lines that protect your price and your time without burning the relationship. Save this before your next hard conversation.
 - Emails People Answer | 7 Rules for Men -> https://toughg.com/posts/emails-people-answer-men-over-23/ (board: Professional)
