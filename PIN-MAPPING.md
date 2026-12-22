@@ -14,7 +14,7 @@ Base: https://toughg.com (temporary github.io until toughg.com bought; then rebu
 - 09-hard-thing-first.png -> https://toughg.com/posts/30-day-discipline-challenge/
 - 10-fragrance-mistakes.png -> https://toughg.com/posts/cologne-mistakes-that-make-you-smell-cheap/
 
-## 48 post pins (titles to publish)
+## 54 post pins (titles to publish)
 - Men's Fragrance Guide | 7 Families, When to Wear Each -> https://toughg.com/posts/fragrance-families-every-man-should-know/ (board: Fragrance)
 - 5 Cologne Mistakes | Smell Expensive Instead -> https://toughg.com/posts/cologne-mistakes-that-make-you-smell-cheap/ (board: Fragrance)
 - Make Cologne Last All Day | 6 Simple Rules -> https://toughg.com/posts/make-cologne-last-all-day/ (board: Fragrance)
@@ -63,6 +63,12 @@ Base: https://toughg.com (temporary github.io until toughg.com bought; then rebu
 - Protein Without Supplement Hype | 7 Rules -> https://toughg.com/posts/protein-without-supplements-men-over-23/ (board: Fitness & Discipline)
 - Sleep for Shift Workers | 7 Rules for Men -> https://toughg.com/posts/sleep-recovery-shift-workers-men-over-23/ (board: Fitness & Discipline)
 - 10-Minute Mobility Routine | 7 Moves -> https://toughg.com/posts/mobility-10-minute-routine-men-over-23/ (board: Fitness & Discipline)
+- 7 Fit Checks Before You Buy | Men Over 23 -> https://toughg.com/posts/clothes-fit-checks-men-over-23/ (board: Style & Image)
+- 5-Shoe Rotation for Men | Stop Wasting Money -> https://toughg.com/posts/shoe-rotation-men-over-23/ (board: Style & Image)
+- First Month of Safety | Emergency Fund Guide -> https://toughg.com/posts/emergency-fund-first-month-men-over-23/ (board: Money Habits)
+- 50/30/20 Budget for Shift Workers | Real Life Version -> https://toughg.com/posts/budget-50-30-20-shift-workers-men-over-23/ (board: Money Habits)
+- Decision Journal | Stop Repeating Mistakes -> https://toughg.com/posts/decision-journal-men-over-23/ (board: Habits & Mindset)
+- Zone 2 Cardio | Build Your Engine, No Burnout -> https://toughg.com/posts/zone2-cardio-men-over-23/ (board: Fitness & Discipline)
 
 ## 10 new pins: fragrance + grooming appliances for men over 23 (titles + descriptions)
 - 3-Fragrance Rotation After 23 | Fresh, Evening, Formal -> https://toughg.com/posts/build-3-fragrance-rotation-after-23/ (board: Fragrance)
@@ -131,3 +137,15 @@ Base: https://toughg.com (temporary github.io until toughg.com bought; then rebu
   Description: Irregular hours do not have to wreck your training, mood, or energy. Seven sleep and recovery rules for men over 23 who work shifts: protect an anchor sleep block, use light on purpose, nap without ruining the night, time caffeine properly, place training where recovery allows, avoid the days-off trap, and build a wind-down that works at any hour.
 - 10-Minute Mobility Routine | 7 Moves -> https://toughg.com/posts/mobility-10-minute-routine-men-over-23/ (board: Fitness & Discipline)
   Description: Stiff hips, tight ankles, rounded shoulders? This gentle 10-minute mobility routine for men over 23 needs no equipment: seven moves for hips, ankles, thoracic spine, shoulders and neck, plus breathing to finish. Attach it to a daily cue, move slowly, stop if anything hurts, and keep your body ready for training, work, and life without spending money.
+- 7 Fit Checks Before You Buy | Men Over 23 -> https://toughg.com/posts/clothes-fit-checks-men-over-23/ (board: Style & Image)
+  Description: How clothes should fit men over 23: shoulder, chest, sleeve, waist, trouser break and t-shirt checks before you buy, so money goes on pieces you will actually wear for years.
+- 5-Shoe Rotation for Men | Stop Wasting Money -> https://toughg.com/posts/shoe-rotation-men-over-23/ (board: Style & Image)
+  Description: Five shoes men over 23 can rotate: clean white sneakers, brown loafers, suede boots, black dress shoes and trainers, with rest days and care rules that extend shoe life and value per wear.
+- First Month of Safety | Emergency Fund Guide -> https://toughg.com/posts/emergency-fund-first-month-men-over-23/ (board: Money Habits)
+  Description: Build your first one-month emergency fund after 23: essential-cost target, automatic payday transfers, separate account, what counts as an emergency and how to refill it. Calm money basics.
+- 50/30/20 Budget for Shift Workers | Real Life Version -> https://toughg.com/posts/budget-50-30-20-shift-workers-men-over-23/ (board: Money Habits)
+  Description: 50/30/20 budget adjusted for shift-worker life: needs, wants and future percentages, variable income months, buffer weeks and a 15-minute weekly review. Education, not financial advice.
+- Decision Journal | Stop Repeating Mistakes -> https://toughg.com/posts/decision-journal-men-over-23/ (board: Habits & Mindset)
+  Description: Decision journal for men over 23: record the decision, prediction, reasoning and emotional state, review in 30 days and convert repeated mistakes into personal rules.
+- Zone 2 Cardio | Build Your Engine, No Burnout -> https://toughg.com/posts/zone2-cardio-men-over-23/ (board: Fitness & Discipline)
+  Description: Zone 2 cardio for men over 23: talk test, 90-150 weekly minutes, incline walking, bike and stair options, plus how steady cardio supports strength training, recovery and daily energy.
