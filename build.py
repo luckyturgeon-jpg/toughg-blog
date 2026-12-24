@@ -127,10 +127,10 @@ def svg_cover(p,mid=False):
     icon=ICONS.get(p["cat"],ICONS["habits"])
     return f'<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630"><defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#050505"/><stop offset=".6" stop-color="#17171a"/><stop offset="1" stop-color="#2a0d0d"/></linearGradient></defs><rect width="1200" height="630" fill="url(#g)"/><path d="M760 630 L1200 120 L1200 630 Z" fill="#b91c1c" opacity=".22"/><circle cx="955" cy="365" r="215" fill="none" stroke="{accent}" stroke-width="3" opacity=".55"/><circle cx="955" cy="365" r="175" fill="#000" opacity=".35"/>{icon}{body}</svg>'
 PHOTOS={"fragrance":"fragrance.svg","grooming":"grooming-barber.svg","fitness":"fitness-gym.svg","money":"money-desk.svg","style":"style-blazer.svg","habits":"habits-journaling.svg","professional":"professional-meeting.svg"}
-def cover_url(p): return f"{PREFIX}/images/photos/{p['cover']}" if p.get("cover") else (f"{PREFIX}/images/photos/{PHOTOS[p['cat']]}" if p["cat"] in PHOTOS else f"{PREFIX}/images/{p['slug']}.svg")
-def cover_abs(p): return BASE+(f"/images/photos/{p['cover']}" if p.get("cover") else (f"/images/photos/{PHOTOS[p['cat']]}" if p["cat"] in PHOTOS else f"/images/{p['slug']}.svg"))
+def cover_url(p): return f"{PREFIX}/images/realistic/{p['slug']}-hero.jpg"
+def cover_abs(p): return BASE+f"/images/realistic/{p['slug']}-hero.jpg"
 def card(p):
-    return f'<article class="card"><a href="{PREFIX}/posts/{p["slug"]}/"><img class="cover" src="{cover_url(p)}" alt="{esc(p["title"])} cover image" loading="lazy" width="1200" height="630"></a><div class="card-body"><span class="cat">{CATS[p["cat"]][0]}</span><h3><a href="{PREFIX}/posts/{p["slug"]}/">{esc(p["title"])}</a></h3><p>{esc(p["desc"])}</p><a class="read" href="{PREFIX}/posts/{p["slug"]}/">Read the guide &rarr;</a></div></article>'
+    return f'<article class="card"><a href="{PREFIX}/posts/{p["slug"]}/"><img class="cover" src="{cover_url(p)}" alt="{esc(p["title"])} cover image" loading="lazy" width="1000" height="1500"></a><div class="card-body"><span class="cat">{CATS[p["cat"]][0]}</span><h3><a href="{PREFIX}/posts/{p["slug"]}/">{esc(p["title"])}</a></h3><p>{esc(p["desc"])}</p><a class="read" href="{PREFIX}/posts/{p["slug"]}/">Read the guide &rarr;</a></div></article>'
 urls=[]
 # home
 SEG=[("fragrance","01","Fragrance","IMAGE — Smell like a man with standards. Families, notes, occasions, longevity."),
@@ -170,7 +170,7 @@ for i,p in enumerate(POSTS):
     disclosure=f'<p class="muted"><em>Disclosure: this guide is general education, not medical, financial or professional advice. Products and tools are discussed generically; future links may be affiliate links, meaning we may earn a commission at no extra cost to you. See our <a href="{PREFIX}/disclosure/">disclosure page</a>. We do not publish fake reviews.</em></p>' 
     checklist="".join(f"<li>{esc(t)}</li>" for t,_ in p["items"])
     words_body=f"""<p><span class="cat">{CATS[p['cat']][0]}</span></p><h1>{esc(p['title'])}</h1>
-<figure class="post-img"><img src="{cover_url(p)}" alt="{esc(p['title'])} cover image" width="1200" height="630"><figcaption>{esc(p['title'])} \u2014 original TOUGH G illustration.</figcaption></figure>
+<figure class="post-img"><img src="{cover_url(p)}" alt="{esc(p['title'])} cover image" width="1200" height="630"><figcaption>{esc(p['title'])} \u2014 AI-assisted realistic illustration, not a photograph.</figcaption></figure>
 <p>{esc(p['desc'])} This guide is written for real life: a working man, a normal budget, and standards that do not depend on motivation being high. Read it once, pick the two rules that fit your week, and practise them until they become automatic. A gentleman is not built by one dramatic decision; he is built by small correct choices repeated until other people call it character. Everything here is educational and original: no copied quotes, no fake product reviews, and no medical or financial promises. Where fragrance is discussed, the advice is about families, notes, occasions and application, so you can judge any bottle with your own nose instead of following hype.</p>
 {items}
 {disclosure}
