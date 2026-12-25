@@ -163,10 +163,22 @@ for i,p in enumerate(POSTS):
         f,cap=imgs[n-1]
         return f'<figure class="item-img"><img src="{PREFIX}/images/photos/{f}" alt="{esc(cap)}" loading="lazy"><figcaption>{esc(cap)} \u2014 original TOUGH G illustration.</figcaption></figure>'
     items="".join((midfig if n==half+1 else "")+f"<h2>{n}. {esc(t)}</h2>"+itemfig(n)+f"<p>{esc(x)}</p>" for n,(t,x) in enumerate(p["items"],1))
-    if p.get("links"):
-        by={q["slug"]:q for q in POSTS}
-        items+="<h2>Related TOUGH G guides</h2><ul>"+"".join(f'<li><a href="{PREFIX}/posts/{s}/">{esc(by[s]["title"])}</a></li>' for s in p["links"] if s in by)+"</ul>"
-    rel=[q for q in POSTS if q["cat"]==p["cat"] and q["slug"]!=p["slug"]][:2] or POSTS[(i+1)%len(POSTS):(i+3)%len(POSTS)]
+    # seo-cluster-v1: pillar + rotating siblings so every guide links out
+    # descriptively and inbound links spread across the whole cluster
+    # (local-SEO lesson: internal linking structure, not just homepage links).
+    PILLARS={"fragrance":"fragrance-guide-men-over-23","grooming":"grooming-guide-men-over-23","style":"first-impressions-image-men-over-23","habits":"gentleman-habits-that-cost-nothing","fitness":"progressive-overload-basics-men-over-23","money":"cashflow-basics-men-over-23","professional":"professional-communication-negotiation-men"}
+    by={q["slug"]:q for q in POSTS}
+    same=[q for q in POSTS if q["cat"]==p["cat"] and q["slug"]!=p["slug"]]
+    pos=[q["slug"] for q in POSTS if q["cat"]==p["cat"]].index(p["slug"])
+    rel=[same[(pos+j)%len(same)] for j in range(min(4,len(same)))] if same else [POSTS[(i+j)%len(POSTS)] for j in range(1,5)]
+    cluster=[]
+    pillar=PILLARS.get(p["cat"])
+    if pillar and pillar!=p["slug"] and pillar in by: cluster.append(pillar)
+    for s in (p.get("links") or []):
+        if s in by and s!=p["slug"] and s not in cluster: cluster.append(s)
+    for q in rel:
+        if q["slug"] not in cluster: cluster.append(q["slug"])
+    items+="<h2>Related TOUGH G guides</h2><p>Start with the main guide for this arena, then work through the related guides — each one links back, so the system builds step by step.</p><ul>"+"".join(f'<li><a href="{PREFIX}/posts/{s}/">{esc(by[s]["title"])}</a></li>' for s in cluster[:6])+"</ul>"
     disclosure=f'<p class="muted"><em>Disclosure: this guide is general education, not medical, financial or professional advice. Products and tools are discussed generically; future links may be affiliate links, meaning we may earn a commission at no extra cost to you. See our <a href="{PREFIX}/disclosure/">disclosure page</a>. We do not publish fake reviews.</em></p>' 
     checklist="".join(f"<li>{esc(t)}</li>" for t,_ in p["items"])
     words_body=f"""<p><span class="cat">{CATS[p['cat']][0]}</span></p><h1>{esc(p['title'])}</h1>
