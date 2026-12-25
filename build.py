@@ -78,7 +78,15 @@ footer nav a{border:0;background:transparent;padding:4px 8px;font-size:.8rem}
 .btn{display:block;text-align:center}.btn.alt{margin-left:0}.grid,.segments{grid-template-columns:1fr}nav a{padding:8px 10px;font-size:.78rem}}
 """
 def esc(s): return html.escape(s,quote=True)
-def page(title,desc,path,body,ld=None,img=None):
+def seo_desc(d):
+    # SEO preflight rule: meta/og/twitter description 110-165 chars.
+    d=" ".join(str(d).split())
+    if len(d)>160:
+        d=d[:157].rsplit(" ",1)[0].rstrip(" ,;:—-")+"."
+    return d
+DEFAULT_OG=BASE+"/images/realistic/discipline-when-motivation-dies-men-over-23-hero.jpg"
+def page(title,desc,path,body,ld=None,img=None,og_type="website"):
+    desc=seo_desc(desc); img=img or DEFAULT_OG
     canon=BASE+path
     lds=f'<script type="application/ld+json">{json.dumps(ld)}</script>' if ld else ""
     nav="".join(f'<a href="{PREFIX}/categories/{k}/">{v[0]}</a>' for k,v in CATS.items())
@@ -86,10 +94,10 @@ def page(title,desc,path,body,ld=None,img=None):
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="fo-verify" content="66f71c41-a164-4c96-9b77-7649def0cfda" />
 <meta name="google-site-verification" content="ylfyDuX6N-ohAJEnymM8dLZoS5WINHKMr_pC3KlQ9CU" />
-<title>{esc(title)} | TOUGH G Motivation</title><meta name="description" content="{esc(desc)}">
+<title>{esc(title)} | TOUGH G</title><meta name="description" content="{esc(desc)}">
 <link rel="canonical" href="{canon}"><meta property="og:title" content="{esc(title)}">
-<meta property="og:description" content="{esc(desc)}"><meta property="og:type" content="website">
-<meta property="og:url" content="{canon}">{f'<meta property="og:image" content="{img}"><meta name="twitter:image" content="{img}">' if img else ""}<meta name="twitter:card" content="summary_large_image">
+<meta property="og:description" content="{esc(desc)}"><meta property="og:type" content="{og_type}">
+<meta property="og:url" content="{canon}"><meta property="og:image" content="{img}"><meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="{esc(title)}"><meta name="twitter:description" content="{esc(desc)}"><meta name="twitter:image" content="{img}">
 <link rel="stylesheet" href="{PREFIX}/style.css">{lds}</head><body>
 <header><div class="logo">TOUGH <b>G</b></div><p class="tag">Image &bull; Money &bull; Mindset &bull; Fitness &bull; Professional</p>
 <nav><a href="{PREFIX}/">Home</a>{nav}<a href="{PREFIX}/shop/">Shop</a><a href="{PREFIX}/about/">About</a></nav></header>
@@ -130,7 +138,7 @@ PHOTOS={"fragrance":"fragrance.svg","grooming":"grooming-barber.svg","fitness":"
 def cover_url(p): return f"{PREFIX}/images/realistic/{p['slug']}-hero.jpg"
 def cover_abs(p): return BASE+f"/images/realistic/{p['slug']}-hero.jpg"
 def card(p):
-    return f'<article class="card"><a href="{PREFIX}/posts/{p["slug"]}/"><img class="cover" src="{cover_url(p)}" alt="{esc(p["title"])} cover image" loading="lazy" width="1000" height="1500"></a><div class="card-body"><span class="cat">{CATS[p["cat"]][0]}</span><h3><a href="{PREFIX}/posts/{p["slug"]}/">{esc(p["title"])}</a></h3><p>{esc(p["desc"])}</p><a class="read" href="{PREFIX}/posts/{p["slug"]}/">Read the guide &rarr;</a></div></article>'
+    return f'<article class="card"><a href="{PREFIX}/posts/{p["slug"]}/"><img class="cover" src="{cover_url(p)}" alt="{esc(p["title"])} cover image" loading="lazy" decoding="async" width="1000" height="1500"></a><div class="card-body"><span class="cat">{CATS[p["cat"]][0]}</span><h3><a href="{PREFIX}/posts/{p["slug"]}/">{esc(p["title"])}</a></h3><p>{esc(p["desc"])}</p><a class="read" href="{PREFIX}/posts/{p["slug"]}/">Read the guide &rarr;</a></div></article>'
 urls=[]
 # home
 SEG=[("fragrance","01","Fragrance","IMAGE — Smell like a man with standards. Families, notes, occasions, longevity."),
@@ -140,7 +148,7 @@ SEG=[("fragrance","01","Fragrance","IMAGE — Smell like a man with standards. F
 ("habits","05","Habits & Mindset","PSYCHOLOGY — Behaviour, thinking traps, gentleman habits, daily reps."),
 ("fitness","06","Fitness","PHYSICAL — Strength, recovery, conditioning. Systems that survive real life."),
 ("professional","07","Professional","INTELLECTUAL — Communication, negotiation, skills and career value.")]
-segs="".join(f'<a class="segment" href="{PREFIX}/categories/{k}/"><img src="{cover_url(next(p for p in POSTS if p["cat"]==k))}" alt="{t} cover image" loading="lazy" width="1200" height="630"><span class="num">{n} /</span><h3>{t}</h3><p>{d}</p><span class="count">{sum(1 for p in POSTS if p["cat"]==k)} guides &rarr;</span></a>' for k,n,t,d in SEG)
+segs="".join(f'<a class="segment" href="{PREFIX}/categories/{k}/"><img src="{cover_url(next(p for p in POSTS if p["cat"]==k))}" alt="{t} cover image" loading="lazy" decoding="async" width="1200" height="630"><span class="num">{n} /</span><h3>{t}</h3><p>{d}</p><span class="count">{sum(1 for p in POSTS if p["cat"]==k)} guides &rarr;</span></a>' for k,n,t,d in SEG)
 body=f"""<section class="hero"><p class="kicker">TOUGH G &mdash; Gentleman Discipline</p><h1>Become the man<br>you <span>respect.</span></h1><p>Image, money, mindset, fitness and professional value &mdash; five departments, practical rules for men who train, work and build. No hype. No fake reviews. Just standards you can use today.</p><div class="rules"><span>Look sharp</span><span>Build money</span><span>Think clear</span><span>Train strong</span><span>Work valuable</span></div><a class="btn" href="{PREFIX}/categories/fragrance/">Start: Fragrance</a><a class="btn alt" href="{PREFIX}/shop/">Starter Kit</a></section>
 <h2 class="section-head">Choose your arena</h2><div class="segments">{segs}</div>
 <h2 class="section-head">Start here</h2><div class="grid">{''.join(card(p) for p in POSTS[:6])}</div>
@@ -150,18 +158,18 @@ write("index.html",page("Gentleman Motivation, Fragrance & Style Guides","TOUGH 
 # categories
 for k,(name,desc) in CATS.items():
     ps=[p for p in POSTS if p["cat"]==k]
-    b=f"<section class='hero'><p class='kicker'>TOUGH G / Segment</p><h1>{name}</h1><p>{desc}</p><div class='rules'><span>{len(ps)} guides</span><span>No hype</span></div></section><div class='grid'>{''.join(card(p) for p in ps)}</div>"
+    b=f"<section class='hero'><p class='kicker'>TOUGH G / Segment</p><h1>{name}</h1><p>{desc}</p><div class='rules'><span>{len(ps)} guides</span><span>No hype</span></div></section><h2 class=\"section-head\">All guides</h2><div class='grid'>{''.join(card(p) for p in ps)}</div>"
     write(f"categories/{k}/index.html",page(name,desc,f"/categories/{k}/",b));urls.append(f"/categories/{k}/")
 # posts
 for i,p in enumerate(POSTS):
     half=max(1,len(p["items"])//2)
     mid_src=f"{PREFIX}/images/photos/{p['mid']}" if p.get("mid") else f"{PREFIX}/images/{p['slug']}-mid.svg"
-    midfig=f'<figure class="post-img"><img src="{mid_src}" alt="{esc(p["title"])} system illustration" loading="lazy" width="1200" height="630"><figcaption>The system at a glance \u2014 original TOUGH G illustration.</figcaption></figure>'
+    midfig=f'<figure class="post-img"><img src="{mid_src}" alt="{esc(p["title"])} system illustration" loading="lazy" decoding="async" width="1200" height="630"><figcaption>The system at a glance \u2014 original TOUGH G illustration.</figcaption></figure>'
     imgs=p.get("item_images") or []
     def itemfig(n):
         if n-1>=len(imgs) or not imgs[n-1]: return ""
         f,cap=imgs[n-1]
-        return f'<figure class="item-img"><img src="{PREFIX}/images/photos/{f}" alt="{esc(cap)}" loading="lazy"><figcaption>{esc(cap)} \u2014 original TOUGH G illustration.</figcaption></figure>'
+        return f'<figure class="item-img"><img src="{PREFIX}/images/photos/{f}" alt="{esc(cap)}" loading="lazy" decoding="async"><figcaption>{esc(cap)} \u2014 original TOUGH G illustration.</figcaption></figure>'
     items="".join((midfig if n==half+1 else "")+f"<h2>{n}. {esc(t)}</h2>"+itemfig(n)+f"<p>{esc(x)}</p>" for n,(t,x) in enumerate(p["items"],1))
     # seo-cluster-v1: pillar + rotating siblings so every guide links out
     # descriptively and inbound links spread across the whole cluster
@@ -182,7 +190,7 @@ for i,p in enumerate(POSTS):
     disclosure=f'<p class="muted"><em>Disclosure: this guide is general education, not medical, financial or professional advice. Products and tools are discussed generically; future links may be affiliate links, meaning we may earn a commission at no extra cost to you. See our <a href="{PREFIX}/disclosure/">disclosure page</a>. We do not publish fake reviews.</em></p>' 
     checklist="".join(f"<li>{esc(t)}</li>" for t,_ in p["items"])
     words_body=f"""<p><span class="cat">{CATS[p['cat']][0]}</span></p><h1>{esc(p['title'])}</h1>
-<figure class="post-img"><img src="{cover_url(p)}" alt="{esc(p['title'])} cover image" width="1200" height="630"><figcaption>{esc(p['title'])} \u2014 AI-assisted realistic illustration, not a photograph.</figcaption></figure>
+<figure class="post-img"><img src="{cover_url(p)}" alt="{esc(p['title'])} cover image" width="1200" height="630" loading="eager" fetchpriority="high" decoding="async"><figcaption>{esc(p['title'])} \u2014 AI-assisted realistic illustration, not a photograph.</figcaption></figure>
 <p>{esc(p['desc'])} This guide is written for real life: a working man, a normal budget, and standards that do not depend on motivation being high. Read it once, pick the two rules that fit your week, and practise them until they become automatic. A gentleman is not built by one dramatic decision; he is built by small correct choices repeated until other people call it character. Everything here is educational and original: no copied quotes, no fake product reviews, and no medical or financial promises. Where fragrance is discussed, the advice is about families, notes, occasions and application, so you can judge any bottle with your own nose instead of following hype.</p>
 {items}
 {disclosure}
@@ -192,8 +200,8 @@ for i,p in enumerate(POSTS):
 <h2>Quick checklist</h2><ul>{checklist}</ul>
 <div class="cta"><h2>The Gentleman Starter Kit</h2><p>Fragrance, grooming, style and habits checklists in one practical guide. Coming soon.</p><a class="btn" href="{PREFIX}/shop/">See the shop</a></div>
 <h2>Keep reading</h2><div class="grid">{''.join(card(q) for q in rel)}</div>"""
-    ld={"@context":"https://schema.org","@type":"Article","headline":p["title"],"description":p["desc"],"author":{"@type":"Organization","name":"TOUGH G Motivation"},"mainEntityOfPage":BASE+f"/posts/{p['slug']}/","image":cover_abs(p)}
-    write(f"posts/{p['slug']}/index.html",page(p["title"],p["desc"],f"/posts/{p['slug']}/",words_body,ld,img=cover_abs(p)));urls.append(f"/posts/{p['slug']}/")
+    ld={"@context":"https://schema.org","@type":"Article","headline":p["title"],"description":seo_desc(p["desc"]),"author":{"@type":"Organization","name":"TOUGH G Motivation"},"mainEntityOfPage":BASE+f"/posts/{p['slug']}/","image":cover_abs(p)}
+    write(f"posts/{p['slug']}/index.html",page(p["title"],p["desc"],f"/posts/{p['slug']}/",words_body,ld,img=cover_abs(p),og_type="article"));urls.append(f"/posts/{p['slug']}/")
 # static pages
 PAGES={
 "about":("About TOUGH G","TOUGH G Motivation is a gentleman self-improvement project run by Aissam Siabbou: five departments — personal image (fragrance, grooming, style), financial strategy, behavioural psychology, physical performance and professional development — written in plain practical language. It grew from a Pinterest community of men who want to become sharper, calmer and more reliable. Every guide here is original and educational, written for this site rather than copied from elsewhere. We do not copy quotes, fake reviews or promise medical and financial results, and where a guide is educational rather than professional advice, it says so. Corrections are welcome: email luckyturgeon@gmail.com or message the Pinterest profile @aissamsiabbou, and shown errors are fixed."),
