@@ -14,7 +14,7 @@ Base: https://toughg.com (temporary github.io until toughg.com bought; then rebu
 - 09-hard-thing-first.png -> https://toughg.com/posts/30-day-discipline-challenge/
 - 10-fragrance-mistakes.png -> https://toughg.com/posts/cologne-mistakes-that-make-you-smell-cheap/
 
-## 54 post pins (titles to publish)
+## 55 post pins (titles to publish)
 - Men's Fragrance Guide | 7 Families, When to Wear Each -> https://toughg.com/posts/fragrance-families-every-man-should-know/ (board: Fragrance)
 - 5 Cologne Mistakes | Smell Expensive Instead -> https://toughg.com/posts/cologne-mistakes-that-make-you-smell-cheap/ (board: Fragrance)
 - Make Cologne Last All Day | 6 Simple Rules -> https://toughg.com/posts/make-cologne-last-all-day/ (board: Fragrance)
@@ -69,6 +69,7 @@ Base: https://toughg.com (temporary github.io until toughg.com bought; then rebu
 - 50/30/20 Budget for Shift Workers | Real Life Version -> https://toughg.com/posts/budget-50-30-20-shift-workers-men-over-23/ (board: Money Habits)
 - Decision Journal | Stop Repeating Mistakes -> https://toughg.com/posts/decision-journal-men-over-23/ (board: Habits & Mindset)
 - Zone 2 Cardio | Build Your Engine, No Burnout -> https://toughg.com/posts/zone2-cardio-men-over-23/ (board: Fitness & Discipline)
+- 24-Hour Rule | Stop Impulse Buying, Start Building -> https://toughg.com/posts/impulse-buying-24-hour-rule-men-over-23/ (board: Money Habits)
 
 ## 10 new pins: fragrance + grooming appliances for men over 23 (titles + descriptions)
 - 3-Fragrance Rotation After 23 | Fresh, Evening, Formal -> https://toughg.com/posts/build-3-fragrance-rotation-after-23/ (board: Fragrance)
@@ -149,3 +150,5 @@ Base: https://toughg.com (temporary github.io until toughg.com bought; then rebu
   Description: Decision journal for men over 23: record the decision, prediction, reasoning and emotional state, review in 30 days and convert repeated mistakes into personal rules.
 - Zone 2 Cardio | Build Your Engine, No Burnout -> https://toughg.com/posts/zone2-cardio-men-over-23/ (board: Fitness & Discipline)
   Description: Zone 2 cardio for men over 23: talk test, 90-150 weekly minutes, incline walking, bike and stair options, plus how steady cardio supports strength training, recovery and daily energy.
+- 24-Hour Rule | Stop Impulse Buying, Start Building -> https://toughg.com/posts/impulse-buying-24-hour-rule-men-over-23/ (board: Money Habits)
+  Description: Impulse buying quietly eats a working man's future. Use the 24-hour rule: screenshot it, write why you want it, sleep on it, check your budget, then buy with intention or walk away richer.
