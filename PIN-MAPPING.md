@@ -14,7 +14,7 @@ Base: https://toughg.com (temporary github.io until toughg.com bought; then rebu
 - 09-hard-thing-first.png -> https://toughg.com/posts/30-day-discipline-challenge/
 - 10-fragrance-mistakes.png -> https://toughg.com/posts/cologne-mistakes-that-make-you-smell-cheap/
 
-## 55 post pins (titles to publish)
+## 59 post pins (titles to publish)
 - Men's Fragrance Guide | 7 Families, When to Wear Each -> https://toughg.com/posts/fragrance-families-every-man-should-know/ (board: Fragrance)
 - 5 Cologne Mistakes | Smell Expensive Instead -> https://toughg.com/posts/cologne-mistakes-that-make-you-smell-cheap/ (board: Fragrance)
 - Make Cologne Last All Day | 6 Simple Rules -> https://toughg.com/posts/make-cologne-last-all-day/ (board: Fragrance)
@@ -70,6 +70,10 @@ Base: https://toughg.com (temporary github.io until toughg.com bought; then rebu
 - Decision Journal | Stop Repeating Mistakes -> https://toughg.com/posts/decision-journal-men-over-23/ (board: Habits & Mindset)
 - Zone 2 Cardio | Build Your Engine, No Burnout -> https://toughg.com/posts/zone2-cardio-men-over-23/ (board: Fitness & Discipline)
 - 24-Hour Rule | Stop Impulse Buying, Start Building -> https://toughg.com/posts/impulse-buying-24-hour-rule-men-over-23/ (board: Money Habits)
+- 5-Second Countdown | Move Before You Hesitate -> https://toughg.com/posts/five-second-countdown-rule-men-over-23/ (board: Habits & Mindset)
+- Fear-Setting | Price the Worst Case -> https://toughg.com/posts/fear-setting-rule-men-over-23/ (board: Habits & Mindset)
+- Raise Your Standards | Stop Tolerating Less -> https://toughg.com/posts/raise-your-standards-rule-men-over-23/ (board: Habits & Mindset)
+- Present-Moment Rule | Calm Is a Skill -> https://toughg.com/posts/present-moment-rule-men-over-23/ (board: Habits & Mindset)
 
 ## 10 new pins: fragrance + grooming appliances for men over 23 (titles + descriptions)
 - 3-Fragrance Rotation After 23 | Fresh, Evening, Formal -> https://toughg.com/posts/build-3-fragrance-rotation-after-23/ (board: Fragrance)
@@ -152,3 +156,11 @@ Base: https://toughg.com (temporary github.io until toughg.com bought; then rebu
   Description: Zone 2 cardio for men over 23: talk test, 90-150 weekly minutes, incline walking, bike and stair options, plus how steady cardio supports strength training, recovery and daily energy.
 - 24-Hour Rule | Stop Impulse Buying, Start Building -> https://toughg.com/posts/impulse-buying-24-hour-rule-men-over-23/ (board: Money Habits)
   Description: Impulse buying quietly eats a working man's future. Use the 24-hour rule: screenshot it, write why you want it, sleep on it, check your budget, then buy with intention or walk away richer.
+- 5-Second Countdown | Move Before You Hesitate -> https://toughg.com/posts/five-second-countdown-rule-men-over-23/ (board: Habits & Mindset)
+  Description: Hesitation is where good intentions die. Count 5-4-3-2-1 and move before your brain negotiates: get up, start the workout, send the message, speak in the meeting. Book Rules series, original TOUGH G paraphrase, no copied quotes.
+- Fear-Setting | Price the Worst Case -> https://toughg.com/posts/fear-setting-rule-men-over-23/ (board: Habits & Mindset)
+  Description: Fear grows in the dark. Write the worst case, how you would repair it, what success could look like, and what staying still costs you in six months. Book Rules series, original TOUGH G paraphrase, no copied quotes.
+- Raise Your Standards | Stop Tolerating Less -> https://toughg.com/posts/raise-your-standards-rule-men-over-23/ (board: Habits & Mindset)
+  Description: Wishes do not change a man; standards do. Set a floor for your body, money, work and relationships, change your state before big decisions, and build daily rituals that hold the line. Book Rules series, original paraphrase.
+- Present-Moment Rule | Calm Is a Skill -> https://toughg.com/posts/present-moment-rule-men-over-23/ (board: Habits & Mindset)
+  Description: Most stress is yesterday replayed or tomorrow rehearsed. Notice the noise, breathe, feel your feet, and handle the one thing in front of you. Book Rules series, original TOUGH G paraphrase, no copied quotes.
