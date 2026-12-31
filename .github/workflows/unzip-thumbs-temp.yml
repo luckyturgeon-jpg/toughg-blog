@@ -1,0 +1,24 @@
+name: unzip-thumbs-temp
+"on": workflow_dispatch
+permissions:
+  contents: write
+jobs:
+  unzip:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Unzip TOUGH G thumbs
+        run: |
+          set -e
+          unzip -o toughg-thumbs.zip
+          count=$(ls tough-g-blog/images/thumbs/*.webp | wc -l)
+          echo "thumbs count $count"
+          test "$count" -eq 60
+          mkdir -p images/thumbs
+          cp tough-g-blog/images/thumbs/*.webp images/thumbs/
+          rm -rf tough-g-blog toughg-thumbs.zip .github/workflows/unzip-thumbs-temp.yml
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A
+          git commit -m "Add homepage compression thumbs (60)"
+          git push
